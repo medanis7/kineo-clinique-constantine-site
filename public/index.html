@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KINEO — Rééducation fonctionnelle &amp; balnéothérapie à Constantine</title>
+  <meta name="description" content="Clinique KINEO à Zouaghi, Constantine : rééducation fonctionnelle, kinésithérapie, balnéothérapie, physiothérapie et podologie. Demandez un rendez-vous.">
+  <meta name="theme-color" content="#0b2c4a">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kineo-clinique-constantine.pages.dev/">
+  <link rel="icon" type="image/jpeg" href="images/client/logo.jpg">
+  <link rel="apple-touch-icon" href="images/client/logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KINEO">
+  <meta property="og:title" content="KINEO — Rééducation fonctionnelle &amp; balnéothérapie à Constantine">
+  <meta property="og:description" content="Rééducation fonctionnelle, kinésithérapie, balnéothérapie, physiothérapie et podologie à Zouaghi, Constantine. Demandez un rendez-vous.">
+  <meta property="og:image" content="https://kineo-clinique-constantine.pages.dev/images/client/clinic-exterior.jpg">
+  <meta property="og:url" content="https://kineo-clinique-constantine.pages.dev/">
+  <meta property="og:locale" content="fr_DZ">
+  <meta property="og:locale:alternate" content="ar_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "KINEO",
+    "description": "Clinique de rééducation fonctionnelle, de kinésithérapie et de balnéothérapie à Zouaghi, Constantine.",
+    "medicalSpecialty": ["PhysicalTherapy", "Physiotherapy", "Rehabilitation"],
+    "telephone": "+213 44 984 400",
+    "email": "info@kineo-dz.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Boulevard des Cliniques, Zouaghi",
+      "addressLocality": "Constantine",
+      "postalCode": "25000",
+      "addressCountry": "DZ"
+    },
+    "sameAs": [
+      "https://www.facebook.com/kineo.dz/",
+      "https://www.instagram.com/kineo.clinique/"
+    ],
+    "hasMap": "https://maps.app.goo.gl/ik1tjDaBYs8ohar2A"
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0b2c4a;
+      --navy-2: #123c60;
+      --teal: #0f9fb0;
+      --teal-dark: #0b8796;
+      --aqua: #23c6d3;
+      --aqua-soft: #e6f7f9;
+      --ink: #15344c;
+      --muted: #567085;
+      --line: #dfeaf0;
+      --bg: #ffffff;
+      --soft: #f3f9fb;
+      --amber: #b7791f;
+      --amber-bg: #fff8e8;
+      --radius: 22px;
+      --shadow: 0 18px 45px -22px rgba(11, 44, 74, 0.28);
+      --shadow-sm: 0 8px 24px -14px rgba(11, 44, 74, 0.25);
+      --container: 1180px;
+      --font: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+      --font-ar: 'Noto Kufi Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[lang="ar"] body { font-family: var(--font-ar); line-height: 1.85; }
+    html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { letter-spacing: 0; line-height: 1.45; }
+    html[lang="ar"] .eyebrow, html[lang="ar"] .photo-tag, html[lang="ar"] .svc-kind, html[lang="ar"] .hero-badges li { letter-spacing: 0; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    h1, h2, h3, h4, p { margin: 0; }
+    .container { width: min(100% - 40px, var(--container)); margin-inline: auto; }
+    .icon { width: 1.25em; height: 1.25em; flex: none; vertical-align: middle; }
+    .arrow-icon { transition: transform .2s ease; }
+    [dir="rtl"] .arrow-icon { transform: scaleX(-1); }
+    .ltr { direction: ltr; unicode-bidi: isolate; }
+    .skip-link {
+      position: absolute; inset-inline-start: 16px; top: -60px; z-index: 200;
+      background: var(--navy); color: #fff; padding: 10px 16px; border-radius: 10px;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 12px; }
+    :focus-visible { outline: 3px solid var(--aqua); outline-offset: 2px; border-radius: 6px; }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 14px 24px; border-radius: 999px; border: 2px solid transparent;
+      font-weight: 700; font-size: .97rem; line-height: 1.2; text-align: center;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--primary { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; box-shadow: 0 12px 26px -12px rgba(15, 159, 176, .75); }
+    .btn--primary:hover { box-shadow: 0 16px 30px -12px rgba(15, 159, 176, .85); }
+    .btn--outline { background: #fff; color: var(--navy); border-color: #cfe0e8; }
+    .btn--outline:hover { border-color: var(--teal); color: var(--teal-dark); }
+    .btn--ghost { background: var(--aqua-soft); color: var(--navy); }
+    .btn--ghost:hover { background: #d5f1f5; }
+    .btn--light { background: #fff; color: var(--navy); }
+    .btn--light:hover { background: var(--aqua-soft); }
+    .btn--sm { padding: 10px 18px; font-size: .88rem; }
+    .btn--block { width: 100%; }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(223, 234, 240, .9);
+    }
+    .header-inner { display: flex; align-items: center; gap: 18px; min-height: 78px; }
+    .brand { display: flex; align-items: center; gap: 12px; flex: none; }
+    .brand img { width: 54px; height: 54px; border-radius: 15px; object-fit: cover; box-shadow: 0 6px 16px -8px rgba(11, 44, 74, .45); }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-text strong { font-size: 1.42rem; font-weight: 800; color: var(--navy); letter-spacing: .06em; }
+    .brand-text small { color: var(--muted); font-size: .68rem; font-weight: 600; max-width: 230px; margin-top: 3px; }
+    .nav { display: flex; align-items: center; gap: 26px; margin-inline-start: auto; }
+    .nav a { font-size: .93rem; font-weight: 600; color: var(--ink); position: relative; padding: 6px 0; transition: color .18s ease; }
+    .nav a::after { content: ""; position: absolute; inset-inline-start: 0; bottom: 0; height: 2px; width: 0; background: var(--teal); border-radius: 2px; transition: width .2s ease; }
+    .nav a:hover { color: var(--teal-dark); }
+    .nav a:hover::after { width: 100%; }
+    .nav .nav-cta { display: none; }
+    .header-actions { display: flex; align-items: center; gap: 12px; flex: none; }
+    .lang-switch { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); }
+    .lang-switch button {
+      border: 0; background: transparent; padding: 6px 13px; border-radius: 999px;
+      font-weight: 700; font-size: .84rem; color: var(--muted); transition: background .18s ease, color .18s ease;
+    }
+    .lang-switch button.active { background: var(--navy); color: #fff; }
+    .burger { display: none; border: 1px solid var(--line); background: #fff; border-radius: 12px; width: 46px; height: 46px; align-items: center; justify-content: center; color: var(--navy); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(900px 420px at 88% 8%, rgba(35, 198, 211, .18), transparent 62%),
+        radial-gradient(700px 380px at 0% 100%, rgba(35, 198, 211, .12), transparent 60%),
+        linear-gradient(180deg, #f2fafc 0%, #ffffff 100%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.06fr .94fr; gap: clamp(32px, 5vw, 64px); align-items: center; padding-block: clamp(42px, 6vw, 78px) clamp(56px, 7vw, 86px); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--teal-dark); margin-bottom: 14px;
+    }
+    .eyebrow .icon { width: 1.1em; height: 1.1em; }
+    .hero h1 { font-size: clamp(2.15rem, 4.6vw, 3.7rem); line-height: 1.08; font-weight: 800; color: var(--navy); letter-spacing: -.02em; }
+    .hero h1 .accent {
+      display: inline-block; color: var(--teal-dark); position: relative;
+      background: linear-gradient(transparent 78%, rgba(35, 198, 211, .28) 78%);
+      border-radius: 4px;
+    }
+    html[lang="ar"] .hero h1 { letter-spacing: 0; }
+    .hero-lead { margin-top: 20px; font-size: clamp(1.02rem, 1.4vw, 1.15rem); color: var(--muted); max-width: 560px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 28px; }
+    .hero-badges li { display: inline-flex; align-items: center; gap: 8px; font-size: .86rem; font-weight: 600; color: var(--ink); letter-spacing: .01em; }
+    .hero-badges .icon { width: 18px; height: 18px; color: var(--teal-dark); background: var(--aqua-soft); border-radius: 50%; padding: 3px; }
+    .hero-visual { position: relative; margin-bottom: 22px; }
+    .hero-photo {
+      position: relative; margin: 0; border-radius: 30px; overflow: hidden;
+      aspect-ratio: 1 / 1.08; box-shadow: 0 34px 70px -34px rgba(11, 44, 74, .55);
+      background: var(--aqua-soft);
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
+    .hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 44, 74, .05) 0%, transparent 45%, rgba(8, 32, 54, .78) 100%); pointer-events: none; }
+    .hero-photo figcaption {
+      position: absolute; inset-inline: 22px; bottom: 18px; z-index: 2; color: #fff;
+      font-size: .88rem; font-weight: 500; line-height: 1.45; text-shadow: 0 1px 8px rgba(0, 0, 0, .35);
+    }
+    .photo-tag {
+      display: inline-flex; align-items: center; gap: 6px; position: absolute; z-index: 3;
+      inset-inline-start: 16px; top: 16px; padding: 7px 12px; border-radius: 999px;
+      font-size: .74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      background: rgba(255, 255, 255, .94); color: var(--navy); box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .35);
+      backdrop-filter: blur(6px);
+    }
+    .photo-tag .icon { width: 15px; height: 15px; }
+    .photo-tag--real { background: #e9fbf3; color: #0b6b4f; }
+    .photo-tag--illus { background: rgba(255, 255, 255, .9); color: var(--muted); }
+    .hero-float {
+      position: absolute; inset-inline-start: -18px; bottom: -22px; z-index: 4;
+      display: flex; align-items: center; gap: 12px; padding: 12px 18px 12px 12px;
+      background: #fff; border-radius: 18px; box-shadow: var(--shadow);
+      border: 1px solid rgba(223, 234, 240, .8);
+    }
+    [dir="rtl"] .hero-float { padding: 12px 12px 12px 18px; }
+    .hero-float-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; background: linear-gradient(135deg, var(--teal), var(--aqua)); color: #fff; flex: none; }
+    .hero-float small { display: block; font-size: .72rem; color: var(--muted); font-weight: 600; }
+    .hero-float strong { display: block; font-size: 1.02rem; color: var(--navy); font-weight: 800; letter-spacing: .01em; }
+
+    /* ---------- Highlights ---------- */
+    .highlights { padding-block: 6px 10px; }
+    .highlights-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .highlight {
+      display: flex; gap: 13px; align-items: flex-start; padding: 20px 18px;
+      border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+    }
+    .highlight-icon { width: 42px; height: 42px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--aqua-soft); color: var(--teal-dark); }
+    .highlight h3 { font-size: .95rem; font-weight: 700; color: var(--navy); line-height: 1.35; }
+    .highlight p { font-size: .84rem; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+
+    /* ---------- Sections ---------- */
+    .section { padding-block: clamp(56px, 7vw, 92px); }
+    .section--soft { background: var(--soft); }
+    .section-head { max-width: 760px; margin-bottom: clamp(30px, 4vw, 46px); }
+    .section-head.center { margin-inline: auto; text-align: center; }
+    .section-head h2 { font-size: clamp(1.7rem, 3.1vw, 2.5rem); line-height: 1.18; font-weight: 800; color: var(--navy); letter-spacing: -.015em; }
+    .section-head p { margin-top: 14px; color: var(--muted); font-size: 1.02rem; }
+    section[id] { scroll-margin-top: 92px; }
+
+    /* ---------- Intro ---------- */
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+    .intro-copy p { color: var(--muted); margin-top: 16px; font-size: 1rem; }
+    .pillar-list { display: grid; gap: 14px; }
+    .pillar {
+      display: flex; gap: 15px; align-items: flex-start; padding: 20px 22px;
+      background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow-sm);
+    }
+    .pillar-icon { width: 46px; height: 46px; border-radius: 14px; flex: none; display: grid; place-items: center; background: linear-gradient(135deg, var(--teal), var(--aqua)); color: #fff; }
+    .pillar h3 { font-size: 1.02rem; color: var(--navy); font-weight: 700; }
+    .pillar p { color: var(--muted); font-size: .9rem; margin-top: 3px; line-height: 1.55; }
+    .note {
+      display: flex; gap: 10px; align-items: flex-start; margin-top: 18px; padding: 16px 18px;
+      background: var(--aqua-soft); border-radius: 16px; font-size: .88rem; color: #22506a; line-height: 1.6;
+    }
+    .note .icon { margin-top: 2px; color: var(--teal-dark); }
+
+    /* ---------- Services ---------- */
+    .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .svc-card {
+      display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line);
+      border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .svc-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #c7e5ec; }
+    .svc-media { position: relative; height: 176px; overflow: hidden; background: #dff2f6; }
+    .svc-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .svc-card:hover .svc-media img { transform: scale(1.045); }
+    .svc-media .photo-tag { top: auto; bottom: 12px; inset-inline-start: 12px; font-size: .66rem; padding: 5px 10px; }
+    .svc-kind {
+      position: absolute; top: 12px; inset-inline-start: 12px; z-index: 3;
+      background: rgba(11, 44, 74, .85); color: #fff; padding: 5px 11px; border-radius: 999px;
+      font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      backdrop-filter: blur(4px);
+    }
+    .svc-media--icon {
+      display: grid; place-items: center; height: 118px;
+      background: radial-gradient(circle at 82% 18%, rgba(255, 255, 255, .35), transparent 45%), linear-gradient(135deg, #0f9fb0 0%, #23c6d3 55%, #7fe0e8 100%);
+    }
+    .svc-media--icon > .icon { width: 58px; height: 58px; color: #fff; opacity: .95; stroke-width: 1.5; }
+    .svc-body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; }
+    .svc-title-row { display: flex; align-items: flex-start; gap: 11px; }
+    .svc-icon { width: 38px; height: 38px; flex: none; border-radius: 11px; display: grid; place-items: center; background: var(--aqua-soft); color: var(--teal-dark); margin-top: 1px; }
+    .svc-title-row h3 { font-size: 1.1rem; line-height: 1.32; font-weight: 700; color: var(--navy); }
+    .svc-body > p { color: var(--muted); font-size: .92rem; margin-top: 11px; line-height: 1.62; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 15px; }
+    .chips li { font-size: .78rem; font-weight: 600; color: #2b5873; background: var(--soft); border: 1px solid #dcecf2; padding: 5px 10px; border-radius: 999px; line-height: 1.35; }
+    .svc-link {
+      display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; padding: 0; border: 0; background: none;
+      color: var(--teal-dark); font-weight: 700; font-size: .9rem; align-self: flex-start;
+    }
+    .svc-link:hover { color: var(--navy); }
+    .svc-link:hover .arrow-icon { transform: translateX(4px); }
+    [dir="rtl"] .svc-link:hover .arrow-icon { transform: scaleX(-1) translateX(4px); }
+    .svc-link .icon { width: 18px; height: 18px; }
+
+    /* ---------- Clinic ---------- */
+    .clinic-grid { display: grid; grid-template-columns: 1fr 1.04fr; gap: clamp(30px, 5vw, 64px); align-items: center; }
+    .clinic-copy p { color: var(--muted); margin-top: 16px; font-size: 1rem; }
+    .feature-list { display: grid; gap: 11px; margin-top: 24px; }
+    .feature-list li { display: flex; gap: 11px; align-items: flex-start; font-weight: 600; font-size: .95rem; color: var(--ink); }
+    .feature-list .icon { width: 22px; height: 22px; padding: 4px; border-radius: 50%; background: var(--aqua-soft); color: var(--teal-dark); margin-top: 1px; }
+    .gallery { display: grid; grid-template-columns: 1.02fr 1fr; grid-template-rows: repeat(2, 1fr); gap: 14px; aspect-ratio: 1 / .92; }
+    .gallery figure { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #d9eef3; box-shadow: var(--shadow-sm); min-height: 0; }
+    .gallery figure:first-child { grid-row: span 2; }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+    .gallery figure:hover img { transform: scale(1.04); }
+    .gallery figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 48%, rgba(8, 30, 52, .8) 100%); pointer-events: none; }
+    .gallery figcaption { position: absolute; inset-inline: 14px; bottom: 12px; z-index: 2; color: #fff; font-size: .8rem; font-weight: 600; line-height: 1.4; text-shadow: 0 1px 6px rgba(0, 0, 0, .4); }
+    .gallery .photo-tag { top: 12px; inset-inline-start: 12px; font-size: .64rem; padding: 4px 9px; }
+
+    /* ---------- Path ---------- */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+    .step { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 26px 22px 24px; box-shadow: var(--shadow-sm); overflow: hidden; }
+    .step::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 4px; background: linear-gradient(90deg, var(--teal), var(--aqua)); }
+    .step-num { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 14px; background: var(--navy); color: #fff; font-weight: 800; font-size: .95rem; letter-spacing: .04em; margin-bottom: 16px; }
+    .step:nth-child(2) .step-num { background: #0f6f86; }
+    .step:nth-child(3) .step-num { background: #0f9fb0; }
+    .step:nth-child(4) .step-num { background: #23b7c9; }
+    .step h3 { font-size: 1.05rem; color: var(--navy); font-weight: 700; line-height: 1.35; }
+    .step p { color: var(--muted); font-size: .9rem; margin-top: 8px; line-height: 1.62; }
+
+    /* ---------- Booking ---------- */
+    .booking-grid { display: grid; grid-template-columns: .86fr 1.14fr; gap: clamp(26px, 4vw, 52px); align-items: start; }
+    .direct-card { margin-top: 26px; padding: 24px; border-radius: 22px; background: linear-gradient(150deg, var(--navy) 0%, #104568 100%); color: #fff; box-shadow: var(--shadow); }
+    .direct-card h3 { font-size: 1.1rem; font-weight: 700; }
+    .direct-card p { color: #c9dfea; font-size: .9rem; margin-top: 7px; }
+    .direct-links { display: grid; gap: 10px; margin-top: 18px; }
+    .direct-links a { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 13px; background: rgba(255, 255, 255, .1); font-weight: 700; font-size: .96rem; transition: background .18s ease; }
+    .direct-links a:hover { background: rgba(255, 255, 255, .2); }
+    .direct-links .icon { color: var(--aqua); }
+    .booking-card { background: #fff; border: 1px solid var(--line); border-radius: 26px; padding: clamp(22px, 3vw, 34px); box-shadow: var(--shadow); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 16px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field--full { grid-column: 1 / -1; }
+    .field label { font-size: .84rem; font-weight: 700; color: var(--navy); }
+    .field label .req { color: var(--teal-dark); }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 12px 14px; border-radius: 13px; border: 1.5px solid #d5e4ec; background: #fbfdfe;
+      font-size: .95rem; color: var(--ink); transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+      min-height: 48px;
+    }
+    .field textarea { resize: vertical; min-height: 104px; line-height: 1.55; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--teal); background: #fff; box-shadow: 0 0 0 4px rgba(35, 198, 211, .16); }
+    .field input::placeholder, .field textarea::placeholder { color: #8ba1b1; }
+    .form-error { display: flex; gap: 9px; align-items: flex-start; margin-top: 16px; padding: 13px 15px; border-radius: 13px; background: #fff1f0; color: #9b2c2c; font-size: .88rem; font-weight: 600; line-height: 1.5; }
+    .form-foot { margin-top: 18px; }
+    .privacy { display: flex; gap: 9px; align-items: flex-start; margin-top: 14px; font-size: .8rem; color: var(--muted); line-height: 1.55; }
+    .privacy .icon { margin-top: 2px; width: 16px; height: 16px; color: var(--teal-dark); }
+    .recap-head { display: flex; gap: 14px; align-items: flex-start; }
+    .recap-check { width: 46px; height: 46px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #e6f8f0; color: #0b8a5f; }
+    .recap-check .icon { width: 24px; height: 24px; stroke-width: 2.4; }
+    .recap-head h3 { font-size: 1.28rem; color: var(--navy); font-weight: 800; line-height: 1.3; }
+    .recap-head p { color: var(--muted); font-size: .92rem; margin-top: 5px; }
+    .recap-list { display: grid; gap: 0; margin: 20px 0 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .recap-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 12px 16px; font-size: .92rem; }
+    .recap-row:nth-child(odd) { background: var(--soft); }
+    .recap-row dt { color: var(--muted); font-weight: 600; }
+    .recap-row dd { margin: 0; color: var(--navy); font-weight: 600; word-break: break-word; }
+    .recap-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .recap-actions .btn { padding: 12px 18px; font-size: .9rem; }
+    .recap-note { display: flex; gap: 9px; align-items: flex-start; margin-top: 16px; padding: 13px 15px; border-radius: 13px; background: var(--amber-bg); color: #815312; font-size: .84rem; line-height: 1.55; }
+    .recap-note .icon { margin-top: 2px; flex: none; color: var(--amber); }
+    .recap-edit { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; background: none; border: 0; padding: 4px 0; color: var(--teal-dark); font-weight: 700; font-size: .88rem; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { max-width: 860px; margin-inline: auto; display: grid; gap: 12px; }
+    .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-sm); overflow: hidden; transition: border-color .2s ease; }
+    .faq-item[open] { border-color: #bfe3ea; }
+    .faq-item summary {
+      list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 19px 22px; cursor: pointer; font-weight: 700; color: var(--navy); font-size: 1rem; line-height: 1.45;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-toggle { width: 30px; height: 30px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--aqua-soft); color: var(--teal-dark); transition: transform .25s ease, background .2s ease; }
+    .faq-toggle .icon { width: 17px; height: 17px; }
+    .faq-item[open] .faq-toggle { transform: rotate(45deg); background: var(--teal); color: #fff; }
+    .faq-answer { padding: 0 22px 20px; color: var(--muted); font-size: .94rem; line-height: 1.68; }
+
+    /* ---------- Contact ---------- */
+    .contact-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(26px, 4vw, 50px); align-items: stretch; }
+    .contact-list { display: grid; gap: 13px; align-content: start; }
+    .contact-item { display: flex; gap: 15px; align-items: flex-start; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-sm); }
+    .contact-icon { width: 44px; height: 44px; flex: none; border-radius: 13px; display: grid; place-items: center; background: var(--aqua-soft); color: var(--teal-dark); }
+    .contact-item h3 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+    html[lang="ar"] .contact-item h3 { letter-spacing: 0; text-transform: none; font-size: .84rem; }
+    .contact-item p, .contact-item a.value { display: block; margin-top: 3px; color: var(--navy); font-weight: 700; font-size: .98rem; line-height: 1.5; }
+    .contact-item a.value:hover { color: var(--teal-dark); }
+    .contact-item .sub { font-weight: 500; color: var(--muted); font-size: .86rem; margin-top: 4px; line-height: 1.55; }
+    .contact-item .mini-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .mini-actions .btn { padding: 8px 14px; font-size: .8rem; }
+    .social-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 10px; }
+    .social-link { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); font-weight: 700; font-size: .84rem; color: var(--navy); transition: border-color .18s ease, color .18s ease, background .18s ease; }
+    .social-link:hover { border-color: var(--teal); color: var(--teal-dark); background: #fff; }
+    .access-card {
+      position: relative; overflow: hidden; border-radius: 26px; padding: clamp(24px, 3.2vw, 36px);
+      background:
+        radial-gradient(420px 260px at 100% 0%, rgba(35, 198, 211, .35), transparent 62%),
+        linear-gradient(155deg, var(--navy) 0%, #0e4468 100%);
+      color: #fff; display: flex; flex-direction: column; align-items: flex-start; box-shadow: var(--shadow);
+    }
+    .access-card img.access-logo { width: 108px; height: 108px; border-radius: 26px; object-fit: cover; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); border: 3px solid rgba(255, 255, 255, .25); }
+    .access-card h3 { margin-top: 20px; font-size: 1.5rem; font-weight: 800; letter-spacing: .05em; }
+    .access-card .access-city { color: var(--aqua); font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; margin-top: 2px; }
+    html[lang="ar"] .access-card .access-city { letter-spacing: 0; text-transform: none; }
+    .access-card p.access-address { color: #d5e7f0; margin-top: 12px; font-size: .97rem; line-height: 1.65; max-width: 360px; }
+    .access-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; width: 100%; }
+    .access-card .btn--onDark { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .3); }
+    .access-card .btn--onDark:hover { background: rgba(255, 255, 255, .2); }
+    .access-map-hint { display: flex; gap: 10px; align-items: flex-start; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: .84rem; color: #c6dce8; line-height: 1.6; width: 100%; }
+    .access-map-hint .icon { color: var(--aqua); flex: none; margin-top: 2px; }
+
+    /* ---------- Footer ---------- */
+    .site-footer { background: #092338; color: #c9dce7; padding: 58px 0 26px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr .8fr 1fr; gap: 36px; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; }
+    .footer-brand img { width: 52px; height: 52px; border-radius: 14px; object-fit: cover; }
+    .footer-brand strong { display: block; color: #fff; font-size: 1.3rem; font-weight: 800; letter-spacing: .06em; }
+    .footer-brand small { display: block; color: #8fb2c8; font-size: .72rem; font-weight: 600; margin-top: 2px; }
+    .footer-col h4 { color: #fff; font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 14px; }
+    html[lang="ar"] .footer-col h4 { letter-spacing: 0; text-transform: none; font-size: .9rem; }
+    .footer-col p { font-size: .88rem; line-height: 1.7; color: #a9c4d6; }
+    .footer-links { display: grid; gap: 8px; }
+    .footer-links a { font-size: .9rem; color: #c9dce7; transition: color .18s ease; }
+    .footer-links a:hover { color: var(--aqua); }
+    .footer-contact { display: grid; gap: 9px; font-size: .9rem; }
+    .footer-contact a { display: inline-flex; align-items: center; gap: 9px; color: #dcebf3; }
+    .footer-contact a:hover { color: var(--aqua); }
+    .footer-contact .icon { color: var(--aqua); width: 18px; height: 18px; }
+    .footer-socials { display: flex; gap: 9px; margin-top: 4px; }
+    .footer-socials a { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 255, 255, .08); color: #fff; transition: background .18s ease; }
+    .footer-socials a:hover { background: var(--teal); }
+    .footer-notes { margin-top: 38px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .12); display: grid; gap: 8px; font-size: .78rem; color: #8fb0c5; line-height: 1.65; }
+    .footer-bottom { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; font-size: .8rem; color: #7fa1b8; }
+
+    /* ---------- Mobile bar & toast ---------- */
+    .mobile-bar { display: none; position: fixed; inset-inline: 0; bottom: 0; z-index: 90; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, .96); backdrop-filter: blur(12px); border-top: 1px solid var(--line); gap: 10px; }
+    .mobile-bar .btn { flex: 1; padding: 13px 12px; font-size: .9rem; }
+    .toast {
+      position: fixed; inset-inline: 0; bottom: 28px; z-index: 300; margin-inline: auto; width: max-content; max-width: calc(100% - 32px);
+      background: var(--navy); color: #fff; padding: 12px 20px; border-radius: 999px; font-size: .88rem; font-weight: 600;
+      box-shadow: var(--shadow); opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity .25s ease, transform .25s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .noscript-box { margin: 20px auto; width: min(100% - 40px, var(--container)); padding: 18px 20px; border-radius: 16px; background: var(--aqua-soft); color: var(--navy); font-size: .95rem; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1080px) {
+      .brand-text small { display: none; }
+      .nav { gap: 20px; }
+      .svc-grid { grid-template-columns: repeat(2, 1fr); }
+      .highlights-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 960px) {
+      .burger { display: inline-flex; }
+      .header-cta { display: none; }
+      .nav {
+        position: absolute; top: 100%; inset-inline: 0; margin: 0;
+        flex-direction: column; align-items: stretch; gap: 0;
+        background: #fff; border-bottom: 1px solid var(--line);
+        padding: 10px 20px 20px; box-shadow: 0 24px 40px -24px rgba(11, 44, 74, .35);
+        display: none;
+      }
+      .nav.open { display: flex; }
+      .nav a { padding: 13px 4px; border-bottom: 1px solid #eef4f7; font-size: 1rem; }
+      .nav a::after { display: none; }
+      .nav .nav-cta { display: inline-flex; justify-content: center; margin-top: 14px; padding: 13px 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; font-weight: 700; }
+      .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+      .hero-visual { max-width: 560px; margin-inline: auto; width: 100%; }
+      .hero-photo { aspect-ratio: 16 / 12; }
+      .hero-photo img { object-position: center 42%; }
+      .intro-grid, .clinic-grid, .booking-grid, .contact-grid { grid-template-columns: 1fr; }
+      .gallery { aspect-ratio: 16 / 10; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid > :first-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 720px) {
+      body { padding-bottom: 74px; }
+      .mobile-bar { display: flex; }
+      .container { width: min(100% - 32px, var(--container)); }
+      .header-inner { min-height: 70px; gap: 10px; }
+      .brand img { width: 46px; height: 46px; border-radius: 13px; }
+      .brand-text strong { font-size: 1.22rem; }
+      .highlights-grid { grid-template-columns: 1fr; gap: 10px; }
+      .highlight { padding: 15px 16px; }
+      .svc-grid { grid-template-columns: 1fr; gap: 18px; }
+      .svc-media { height: 170px; }
+      .steps { grid-template-columns: 1fr; }
+      .gallery { aspect-ratio: auto; grid-template-columns: 1fr 1fr; grid-template-rows: 250px 150px; }
+      .gallery figure:first-child { grid-column: 1 / -1; grid-row: auto; }
+      .hero-ctas .btn { flex: 1 1 auto; }
+      .hero-float { inset-inline-start: 12px; bottom: -18px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .recap-row { grid-template-columns: 1fr; gap: 2px; }
+      .recap-actions .btn { flex: 1 1 100%; }
+      .faq-item summary { padding: 16px 16px; font-size: .95rem; }
+      .faq-answer { padding: 0 16px 16px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+      .toast { bottom: 88px; }
+    }
+    @media (max-width: 420px) {
+      .lang-switch button { padding: 6px 10px; }
+      .hero h1 { font-size: 1.95rem; }
+      .btn { padding: 13px 18px; font-size: .92rem; }
+      .photo-tag { font-size: .64rem; padding: 6px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skipLink">Aller au contenu principal</a>
+  <div id="app"></div>
+  <noscript>
+    <div class="noscript-box">
+      <strong>KINEO</strong> — Clinique de rééducation fonctionnelle et de balnéothérapie, 2 Boulevard des Cliniques, Zouaghi, 25000 Constantine, Algérie.
+      Téléphone : +213 44 984 400 / +213 552 59 39 42 — E-mail : info@kineo-dz.com.
+      Activez JavaScript pour afficher le site complet et le formulaire de demande de rendez-vous.
+    </div>
+  </noscript>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var ICONS = {
+      move: '<circle cx="13" cy="4" r="2"/><path d="M9 21l2-5-2-3 4-4 3 4 3 1"/><path d="M4 13l4-2"/>',
+      hand: '<path d="M8 13V5a1.5 1.5 0 0 1 3 0v6"/><path d="M11 11V4a1.5 1.5 0 0 1 3 0v7"/><path d="M14 11V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L4 15a1.6 1.6 0 0 1 2.6-1.8L8 15"/>',
+      brain: '<path d="M9.5 4A2.5 2.5 0 0 0 7 6.5 3 3 0 0 0 5 9.3a3 3 0 0 0 1.4 2.5A3 3 0 0 0 5 14.6a3 3 0 0 0 2.6 2.9A2.5 2.5 0 0 0 10 20h.5a1.5 1.5 0 0 0 1.5-1.5V5.5A1.5 1.5 0 0 0 10.5 4z"/><path d="M14.5 4A2.5 2.5 0 0 1 17 6.5a3 3 0 0 1 2 2.8 3 3 0 0 1-1.4 2.5 3 3 0 0 1 1.4 2.8 3 3 0 0 1-2.6 2.9A2.5 2.5 0 0 1 14 20h-.5a1.5 1.5 0 0 1-1.5-1.5V5.5A1.5 1.5 0 0 1 13.5 4z"/><path d="M12 9h.01M12 14h.01"/>',
+      bone: '<path d="M4 8h3l2 8 3-14 2 10 2-4h4"/>',
+      waves: '<path d="M2 8c2 0 2 2 4 2s2-2 4-2 2 2 4 2 2-2 4-2 2 2 4 2"/><path d="M2 15c2 0 2 2 4 2s2-2 4-2 2 2 4 2 2-2 4-2 2 2 4 2"/>',
+      bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>',
+      foot: '<path d="M7 21c-2.2 0-3.4-2.2-2.4-4.3.9-1.9.9-3.9 0-5.8C2.8 7.5 4.1 3 7.4 3c2.1 0 3.3 2.1 3.3 5.1 0 2 .1 3.2 1 5 1 2 1.1 7.9-4.7 7.9z"/><circle cx="15" cy="5.6" r="1.2"/><circle cx="18" cy="8.6" r="1.2"/><circle cx="19.4" cy="12.4" r="1.2"/>',
+      stethoscope: '<path d="M5 3v6a4 4 0 0 0 8 0V3"/><path d="M9 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/>',
+      heart: '<path d="M12 20s-7-4.3-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.7 12 20 12 20z"/>',
+      users: '<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5 5"/>',
+      globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+      clipboard: '<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6M9 15h4"/>',
+      layers: '<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/>',
+      shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/>',
+      phone: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+      mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+      pin: '<path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+      clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      check: '<path d="M4 12l5 5L20 6"/>',
+      arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+      calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+      copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
+      camera: '<path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.2"/>',
+      info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+      plus: '<path d="M12 5v14M5 12h14"/>',
+      menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+      close: '<path d="M6 6l12 12M18 6L6 18"/>',
+      facebook: '<path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v8h4v-8h3l1-4h-4V9c0-.6.4-1 1-1z" fill="currentColor" stroke="none"/>',
+      instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>'
+    };
+
+    function icon(name, cls) {
+      var body = ICONS[name] || '';
+      return '<svg class="icon ' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + body + '</svg>';
+    }
+
+    function esc(value) {
+      return String(value == null ? '' : value)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    var NAV_ITEMS = [
+      { key: 'home', id: 'accueil' },
+      { key: 'services', id: 'soins' },
+      { key: 'clinic', id: 'clinique' },
+      { key: 'path', id: 'parcours' },
+      { key: 'faq', id: 'faq' },
+      { key: 'contact', id: 'contact' }
+    ];
+
+    var state = {
+      data: null,
+      lang: 'fr',
+      menuOpen: false,
+      form: { name: '', phone: '', service: '', date: '', timeIndex: 0, message: '' },
+      submitted: false,
+      error: ''
+    };
+
+    function todayISO() {
+      var d = new Date();
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+
+    function formatDate(iso, lang) {
+      if (!iso) return '';
+      var parts = iso.split('-');
+      var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      if (isNaN(d.getTime())) return iso;
+      try {
+        return d.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      } catch (e) { return iso; }
+    }
+
+    function getL() { return state.data[state.lang]; }
+    function getS() { return state.data.shared; }
+
+    function serviceById(id) {
+      var items = getL().services.items;
+      for (var i = 0; i < items.length; i++) { if (items[i].id === id) return items[i]; }
+      return null;
+    }
+
+    function buildRecapText() {
+      var L = getL(), S = getS(), b = L.booking, f = state.form;
+      var svc = serviceById(f.service);
+      var lines = [
+        b.recapLabels.name + ': ' + f.name,
+        b.recapLabels.phone + ': ' + f.phone,
+        b.recapLabels.service + ': ' + (svc ? svc.title : ''),
+        b.recapLabels.date + ': ' + formatDate(f.date, state.lang),
+        b.recapLabels.time + ': ' + b.timeOptions[f.timeIndex]
+      ];
+      if (f.message.trim()) lines.push(b.recapLabels.message + ': ' + f.message.trim());
+      lines.push('', 'KINEO — ' + S.phoneMain + ' / ' + S.phoneAlt + ' — ' + S.email);
+      return lines.join('\n');
+    }
+
+    function headerHtml(L, S) {
+      var navLinks = NAV_ITEMS.map(function (n) {
+        return '<a href="#' + n.id + '">' + esc(L.nav[n.key]) + '</a>';
+      }).join('');
+      var langs = state.data.meta.languages.map(function (l) {
+        var active = l.code === state.lang;
+        return '<button type="button" data-action="set-lang" data-lang="' + l.code + '" class="' + (active ? 'active' : '') + '" aria-pressed="' + active + '" lang="' + l.code + '">' + esc(l.label) + '</button>';
+      }).join('');
+      return '<header class="site-header" id="siteHeader">' +
+        '<div class="container header-inner">' +
+          '<a class="brand" href="#accueil" aria-label="KINEO">' +
+            '<img src="' + S.logo + '" alt="' + esc(L.ui.logoAlt) + '" width="54" height="54">' +
+            '<span class="brand-text"><strong>KINEO</strong><small>' + esc(L.brand.tagline) + '</small></span>' +
+          '</a>' +
+          '<nav class="nav' + (state.menuOpen ? ' open' : '') + '" id="mainNav" aria-label="Navigation">' +
+            navLinks +
+            '<a class="nav-cta" href="#rendez-vous">' + esc(L.nav.book) + '</a>' +
+          '</nav>' +
+          '<div class="header-actions">' +
+            '<div class="lang-switch" role="group" aria-label="' + esc(L.ui.langSwitch) + '">' + langs + '</div>' +
+            '<a class="btn btn--primary btn--sm header-cta" href="#rendez-vous">' + esc(L.nav.book) + '</a>' +
+            '<button class="burger" type="button" data-action="toggle-menu" aria-expanded="' + state.menuOpen + '" aria-controls="mainNav" aria-label="' + esc(state.menuOpen ? L.ui.close : L.ui.menu) + '">' + icon(state.menuOpen ? 'close' : 'menu') + '</button>' +
+          '</div>' +
+        '</div>' +
+      '</header>';
+    }
+
+    function heroHtml(L, S) {
+      var badges = L.hero.badges.map(function (b) {
+        return '<li>' + icon('check') + '<span>' + esc(b) + '</span></li>';
+      }).join('');
+      return '<section class="hero" id="accueil">' +
+        '<div class="container hero-grid">' +
+          '<div class="hero-copy">' +
+            '<p class="eyebrow">' + icon('pin') + esc(L.hero.eyebrow) + '</p>' +
+            '<h1>' + esc(L.hero.title) + ' <span class="accent">' + esc(L.hero.accent) + '</span></h1>' +
+            '<p class="hero-lead">' + esc(L.hero.lead) + '</p>' +
+            '<div class="hero-ctas">' +
+              '<a class="btn btn--primary" href="#rendez-vous">' + icon('calendar') + esc(L.hero.ctaPrimary) + '</a>' +
+              '<a class="btn btn--outline" href="#soins">' + esc(L.hero.ctaSecondary) + icon('arrow', 'arrow-icon') + '</a>' +
+            '</div>' +
+            '<ul class="hero-badges">' + badges + '</ul>' +
+          '</div>' +
+          '<div class="hero-visual">' +
+            '<figure class="hero-photo">' +
+              '<img src="' + S.exterior + '" alt="' + esc(L.clinic.gallery[0].alt) + '" width="1368" height="1440" fetchpriority="high">' +
+              '<span class="photo-tag photo-tag--real">' + icon('camera') + esc(L.hero.realBadge) + '</span>' +
+              '<figcaption>' + esc(L.hero.imageCaption) + '</figcaption>' +
+            '</figure>' +
+            '<a class="hero-float" href="tel:' + S.phoneMainRaw + '">' +
+              '<span class="hero-float-icon">' + icon('phone') + '</span>' +
+              '<span><small>' + esc(L.contact.phoneLabel) + '</small><strong class="ltr">' + esc(S.phoneMain) + '</strong></span>' +
+            '</a>' +
+          '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function highlightsHtml(L) {
+      return '<section class="highlights" aria-label="' + esc(L.brand.tagline) + '">' +
+        '<div class="container highlights-grid">' +
+          L.highlights.map(function (h) {
+            return '<div class="highlight">' +
+              '<span class="highlight-icon">' + icon(h.icon) + '</span>' +
+              '<div><h3>' + esc(h.title) + '</h3><p>' + esc(h.text) + '</p></div>' +
+            '</div>';
+          }).join('') +
+        '</div>' +
+      '</section>';
+    }
+
+    function introHtml(L) {
+      var pillars = L.intro.pillars.map(function (p) {
+        return '<div class="pillar">' +
+          '<span class="pillar-icon">' + icon(p.icon) + '</span>' +
+          '<div><h3>' + esc(p.title) + '</h3><p>' + esc(p.text) + '</p></div>' +
+        '</div>';
+      }).join('');
+      var paras = L.intro.paragraphs.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+      return '<section class="section" id="approche">' +
+        '<div class="container intro-grid">' +
+          '<div class="intro-copy">' +
+            '<p class="eyebrow">' + esc(L.intro.eyebrow) + '</p>' +
+            '<h2 class="section-title" style="font-size:clamp(1.7rem,3.1vw,2.5rem);line-height:1.18;font-weight:800;color:var(--navy);letter-spacing:-.015em;">' + esc(L.intro.title) + '</h2>' +
+            '<p style="font-weight:600;color:var(--ink);font-size:1.05rem;margin-top:14px;">' + esc(L.intro.lead) + '</p>' +
+            paras +
+          '</div>' +
+          '<div>' +
+            '<div class="pillar-list">' + pillars + '</div>' +
+            '<p class="note">' + icon('info') + '<span>' + esc(L.intro.note) + '</span></p>' +
+          '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function servicesHtml(L) {
+      var cards = L.services.items.map(function (it) {
+        var kind = L.services.kindLabels[it.kind] || '';
+        var media;
+        if (it.image) {
+          media = '<div class="svc-media">' +
+            '<img src="' + it.image + '" alt="' + esc(it.imageAlt) + '" loading="lazy" width="600" height="340">' +
+            '<span class="svc-kind">' + esc(kind) + '</span>' +
+            '<span class="photo-tag photo-tag--illus">' + esc(L.services.illustrationLabel) + '</span>' +
+          '</div>';
+        } else {
+          media = '<div class="svc-media svc-media--icon">' +
+            '<span class="svc-kind">' + esc(kind) + '</span>' + icon(it.icon) +
+          '</div>';
+        }
+        var chips = it.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('');
+        return '<article class="svc-card" id="soin-' + it.id + '">' +
+          media +
+          '<div class="svc-body">' +
+            '<div class="svc-title-row"><span class="svc-icon">' + icon(it.icon) + '</span><h3>' + esc(it.title) + '</h3></div>' +
+            '<p>' + esc(it.desc) + '</p>' +
+            '<ul class="chips">' + chips + '</ul>' +
+            '<button class="svc-link" type="button" data-action="pick-service" data-service="' + it.id + '">' + esc(L.services.bookLabel) + icon('arrow', 'arrow-icon') + '</button>' +
+          '</div>' +
+        '</article>';
+      }).join('');
+      return '<section class="section section--soft" id="soins">' +
+        '<div class="container">' +
+          '<div class="section-head">' +
+            '<p class="eyebrow">' + esc(L.services.eyebrow) + '</p>' +
+            '<h2>' + esc(L.services.title) + '</h2>' +
+            '<p>' + esc(L.services.lead) + '</p>' +
+          '</div>' +
+          '<div class="svc-grid">' + cards + '</div>' +
+          '<p class="note">' + icon('info') + '<span>' + esc(L.services.note) + '</span></p>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function clinicHtml(L, S) {
+      var gallery = L.clinic.gallery.slice(0, 3).map(function (g) {
+        var tag = g.real
+          ? '<span class="photo-tag photo-tag--real">' + icon('camera') + esc(L.clinic.realBadge) + '</span>'
+          : '<span class="photo-tag photo-tag--illus">' + esc(L.clinic.illusBadge) + '</span>';
+        return '<figure>' +
+          '<img src="' + g.src + '" alt="' + esc(g.alt) + '" loading="lazy">' +
+          tag +
+          '<figcaption>' + esc(g.caption) + '</figcaption>' +
+        '</figure>';
+      }).join('');
+      var features = L.clinic.features.map(function (f) {
+        return '<li>' + icon('check') + '<span>' + esc(f) + '</span></li>';
+      }).join('');
+      var paras = L.clinic.paragraphs.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+      return '<section class="section" id="clinique">' +
+        '<div class="container clinic-grid">' +
+          '<div class="clinic-copy">' +
+            '<p class="eyebrow">' + esc(L.clinic.eyebrow) + '</p>' +
+            '<h2 style="font-size:clamp(1.7rem,3.1vw,2.5rem);line-height:1.18;font-weight:800;color:var(--navy);letter-spacing:-.015em;">' + esc(L.clinic.title) + '</h2>' +
+            paras +
+            '<ul class="feature-list">' + features + '</ul>' +
+          '</div>' +
+          '<div class="gallery">' + gallery + '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function pathHtml(L) {
+      var steps = L.path.steps.map(function (s) {
+        return '<div class="step">' +
+          '<span class="step-num ltr">' + esc(s.num) + '</span>' +
+          '<h3>' + esc(s.title) + '</h3>' +
+          '<p>' + esc(s.text) + '</p>' +
+        '</div>';
+      }).join('');
+      return '<section class="section section--soft" id="parcours">' +
+        '<div class="container">' +
+          '<div class="section-head">' +
+            '<p class="eyebrow">' + esc(L.path.eyebrow) + '</p>' +
+            '<h2>' + esc(L.path.title) + '</h2>' +
+            '<p>' + esc(L.path.lead) + '</p>' +
+          '</div>' +
+          '<div class="steps">' + steps + '</div>' +
+          '<p class="note">' + icon('info') + '<span>' + esc(L.path.note) + '</span></p>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function faqHtml(L) {
+      var items = L.faq.items.map(function (f) {
+        return '<details class="faq-item">' +
+          '<summary><span>' + esc(f.q) + '</span><span class="faq-toggle">' + icon('plus') + '</span></summary>' +
+          '<div class="faq-answer">' + esc(f.a) + '</div>' +
+        '</details>';
+      }).join('');
+      return '<section class="section" id="faq">' +
+        '<div class="container">' +
+          '<div class="section-head center">' +
+            '<p class="eyebrow">' + esc(L.faq.eyebrow) + '</p>' +
+            '<h2>' + esc(L.faq.title) + '</h2>' +
+            '<p>' + esc(L.faq.lead) + '</p>' +
+          '</div>' +
+          '<div class="faq-list">' + items + '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function bookingFormHtml(L, S) {
+      var f = state.form, b = L.booking;
+      var options = '<option value="" disabled' + (f.service ? '' : ' selected') + '>' + esc(b.placeholders.service) + '</option>' +
+        L.services.items.map(function (it) {
+          return '<option value="' + it.id + '"' + (f.service === it.id ? ' selected' : '') + '>' + esc(it.title) + '</option>';
+        }).join('');
+      var times = b.timeOptions.map(function (t, i) {
+        return '<option value="' + i + '"' + (Number(f.timeIndex) === i ? ' selected' : '') + '>' + esc(t) + '</option>';
+      }).join('');
+      return '<form id="bookingForm" novalidate>' +
+        '<div class="form-grid">' +
+          '<div class="field">' +
+            '<label for="bf-name">' + esc(b.labels.name) + ' <span class="req">*</span></label>' +
+            '<input id="bf-name" name="name" type="text" autocomplete="name" placeholder="' + esc(b.placeholders.name) + '" value="' + esc(f.name) + '" required>' +
+          '</div>' +
+          '<div class="field">' +
+            '<label for="bf-phone">' + esc(b.labels.phone) + ' <span class="req">*</span></label>' +
+            '<input id="bf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="' + esc(b.placeholders.phone) + '" value="' + esc(f.phone) + '" required>' +
+          '</div>' +
+          '<div class="field field--full">' +
+            '<label for="bf-service">' + esc(b.labels.service) + ' <span class="req">*</span></label>' +
+            '<select id="bf-service" name="service" required>' + options + '</select>' +
+          '</div>' +
+          '<div class="field">' +
+            '<label for="bf-date">' + esc(b.labels.date) + ' <span class="req">*</span></label>' +
+            '<input id="bf-date" name="date" type="date" min="' + todayISO() + '" value="' + esc(f.date) + '" required>' +
+          '</div>' +
+          '<div class="field">' +
+            '<label for="bf-time">' + esc(b.labels.time) + '</label>' +
+            '<select id="bf-time" name="timeIndex">' + times + '</select>' +
+          '</div>' +
+          '<div class="field field--full">' +
+            '<label for="bf-message">' + esc(b.labels.message) + '</label>' +
+            '<textarea id="bf-message" name="message" rows="3" placeholder="' + esc(b.placeholders.message) + '">' + esc(f.message) + '</textarea>' +
+          '</div>' +
+        '</div>' +
+        (state.error ? '<p class="form-error" role="alert">' + icon('info') + '<span>' + esc(state.error) + '</span></p>' : '') +
+        '<div class="form-foot">' +
+          '<button class="btn btn--primary btn--block" type="submit">' + icon('calendar') + esc(b.submit) + '</button>' +
+        '</div>' +
+        '<p class="privacy">' + icon('shield') + '<span>' + esc(b.privacy) + '</span></p>' +
+      '</form>';
+    }
+
+    function bookingRecapHtml(L, S) {
+      var b = L.booking, f = state.form;
+      var svc = serviceById(f.service);
+      var rows = [
+        [b.recapLabels.name, f.name],
+        [b.recapLabels.phone, f.phone],
+        [b.recapLabels.service, svc ? svc.title : ''],
+        [b.recapLabels.date, formatDate(f.date, state.lang)],
+        [b.recapLabels.time, b.timeOptions[f.timeIndex]]
+      ];
+      if (f.message.trim()) rows.push([b.recapLabels.message, f.message.trim()]);
+      var dl = rows.map(function (r) {
+        var cls = r[0] === b.recapLabels.phone ? ' class="ltr"' : '';
+        return '<div class="recap-row"><dt>' + esc(r[0]) + '</dt><dd' + cls + '>' + esc(r[1]) + '</dd></div>';
+      }).join('');
+      var mailto = 'mailto:' + S.email + '?subject=' + encodeURIComponent(b.mailSubject) + '&body=' + encodeURIComponent(buildRecapText());
+      return '<div class="recap" id="bookingRecap">' +
+        '<div class="recap-head">' +
+          '<span class="recap-check">' + icon('check') + '</span>' +
+          '<div><h3>' + esc(b.recapTitle) + '</h3><p>' + esc(b.recapIntro) + '</p></div>' +
+        '</div>' +
+        '<dl class="recap-list">' + dl + '</dl>' +
+        '<div class="recap-actions">' +
+          '<a class="btn btn--primary" href="tel:' + S.phoneMainRaw + '">' + icon('phone') + esc(b.callBtn) + '</a>' +
+          '<a class="btn btn--outline" href="' + esc(mailto) + '">' + icon('mail') + esc(b.mailBtn) + '</a>' +
+          '<button class="btn btn--ghost" type="button" data-action="copy-recap">' + icon('copy') + esc(b.copyBtn) + '</button>' +
+        '</div>' +
+        '<p class="recap-note">' + icon('info') + '<span>' + esc(b.recapNote) + '</span></p>' +
+        '<button class="recap-edit" type="button" data-action="edit-recap">' + esc(b.reset) + '</button>' +
+      '</div>';
+    }
+
+    function bookingHtml(L, S) {
+      var b = L.booking;
+      return '<section class="section section--soft" id="rendez-vous">' +
+        '<div class="container">' +
+          '<div class="section-head">' +
+            '<p class="eyebrow">' + esc(b.eyebrow) + '</p>' +
+            '<h2>' + esc(b.title) + '</h2>' +
+            '<p>' + esc(b.lead) + '</p>' +
+          '</div>' +
+          '<div class="booking-grid">' +
+            '<div class="booking-info">' +
+              '<div class="direct-card">' +
+                '<h3>' + esc(b.directTitle) + '</h3>' +
+                '<p>' + esc(b.directText) + '</p>' +
+                '<div class="direct-links">' +
+                  '<a href="tel:' + S.phoneMainRaw + '">' + icon('phone') + '<span class="ltr">' + esc(S.phoneMain) + '</span></a>' +
+                  '<a href="tel:' + S.phoneAltRaw + '">' + icon('phone') + '<span class="ltr">' + esc(S.phoneAlt) + '</span></a>' +
+                  '<a href="mailto:' + S.email + '">' + icon('mail') + '<span class="ltr">' + esc(S.email) + '</span></a>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="booking-card">' +
+              (state.submitted ? bookingRecapHtml(L, S) : bookingFormHtml(L, S)) +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function contactHtml(L, S) {
+      var c = L.contact;
+      var mapsBtn = '<a class="btn btn--outline btn--sm" href="' + S.mapsUrl + '" target="_blank" rel="noopener noreferrer">' + icon('pin') + esc(c.mapsBtn) + '</a>';
+      return '<section class="section" id="contact">' +
+        '<div class="container">' +
+          '<div class="section-head">' +
+            '<p class="eyebrow">' + esc(c.eyebrow) + '</p>' +
+            '<h2>' + esc(c.title) + '</h2>' +
+            '<p>' + esc(c.lead) + '</p>' +
+          '</div>' +
+          '<div class="contact-grid">' +
+            '<div class="contact-list">' +
+              '<div class="contact-item">' +
+                '<span class="contact-icon">' + icon('pin') + '</span>' +
+                '<div><h3>' + esc(c.addressLabel) + '</h3><p>' + esc(S.address[state.lang]) + '</p>' +
+                  '<div class="mini-actions">' + mapsBtn + '</div></div>' +
+              '</div>' +
+              '<div class="contact-item">' +
+                '<span class="contact-icon">' + icon('phone') + '</span>' +
+                '<div><h3>' + esc(c.phoneLabel) + ' / ' + esc(c.phoneAltLabel) + '</h3>' +
+                  '<a class="value ltr" href="tel:' + S.phoneMainRaw + '">' + esc(S.phoneMain) + '</a>' +
+                  '<a class="value ltr" href="tel:' + S.phoneAltRaw + '">' + esc(S.phoneAlt) + '</a>' +
+                '</div>' +
+              '</div>' +
+              '<div class="contact-item">' +
+                '<span class="contact-icon">' + icon('mail') + '</span>' +
+                '<div><h3>' + esc(c.emailLabel) + '</h3><a class="value ltr" href="mailto:' + S.email + '">' + esc(S.email) + '</a></div>' +
+              '</div>' +
+              '<div class="contact-item">' +
+                '<span class="contact-icon">' + icon('clock') + '</span>' +
+                '<div><h3>' + esc(c.hoursLabel) + '</h3><p class="sub">' + esc(c.hoursText) + '</p></div>' +
+              '</div>' +
+              '<div class="contact-item">' +
+                '<span class="contact-icon">' + icon('globe') + '</span>' +
+                '<div><h3>' + esc(c.socialLabel) + '</h3>' +
+                  '<div class="social-row">' +
+                    '<a class="social-link" href="' + S.facebook + '" target="_blank" rel="noopener noreferrer">' + icon('facebook') + 'Facebook</a>' +
+                    '<a class="social-link" href="' + S.instagram + '" target="_blank" rel="noopener noreferrer">' + icon('instagram') + 'Instagram</a>' +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="access-card">' +
+              '<img class="access-logo" src="' + S.logo + '" alt="' + esc(L.ui.logoAlt) + '" width="108" height="108" loading="lazy">' +
+              '<h3>KINEO</h3>' +
+              '<p class="access-city">' + esc(S.city[state.lang]) + '</p>' +
+              '<p class="access-address">' + esc(S.address[state.lang]) + '</p>' +
+              '<div class="access-actions">' +
+                '<a class="btn btn--light" href="' + S.mapsUrl + '" target="_blank" rel="noopener noreferrer">' + icon('pin') + esc(c.mapsBtn) + '</a>' +
+                '<a class="btn btn--onDark" href="tel:' + S.phoneMainRaw + '">' + icon('phone') + esc(c.callBtn) + '</a>' +
+              '</div>' +
+              '<p class="access-map-hint">' + icon('info') + '<span>' + esc(L.hero.imageCaption) + '</span></p>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    function footerHtml(L, S) {
+      var links = NAV_ITEMS.map(function (n) {
+        return '<a href="#' + n.id + '">' + esc(L.nav[n.key]) + '</a>';
+      }).join('') + '<a href="#rendez-vous">' + esc(L.nav.book) + '</a>';
+      return '<footer class="site-footer">' +
+        '<div class="container">' +
+          '<div class="footer-grid">' +
+            '<div>' +
+              '<div class="footer-brand">' +
+                '<img src="' + S.logo + '" alt="' + esc(L.ui.logoAlt) + '" width="52" height="52" loading="lazy">' +
+                '<div><strong>KINEO</strong><small>' + esc(L.brand.tagline) + '</small></div>' +
+              '</div>' +
+              '<p style="margin-top:16px;max-width:420px;">' + esc(L.footer.tagline) + '</p>' +
+              '<div class="footer-socials">' +
+                '<a href="' + S.facebook + '" target="_blank" rel="noopener noreferrer" aria-label="Facebook">' + icon('facebook') + '</a>' +
+                '<a href="' + S.instagram + '" target="_blank" rel="noopener noreferrer" aria-label="Instagram">' + icon('instagram') + '</a>' +
+              '</div>' +
+            '</div>' +
+            '<div class="footer-col">' +
+              '<h4>' + esc(L.nav.home) + '</h4>' +
+              '<div class="footer-links">' + links + '</div>' +
+            '</div>' +
+            '<div class="footer-col">' +
+              '<h4>' + esc(L.contact.eyebrow) + '</h4>' +
+              '<div class="footer-contact">' +
+                '<a href="tel:' + S.phoneMainRaw + '">' + icon('phone') + '<span class="ltr">' + esc(S.phoneMain) + '</span></a>' +
+                '<a href="tel:' + S.phoneAltRaw + '">' + icon('phone') + '<span class="ltr">' + esc(S.phoneAlt) + '</span></a>' +
+                '<a href="mailto:' + S.email + '">' + icon('mail') + '<span class="ltr">' + esc(S.email) + '</span></a>' +
+                '<a href="' + S.mapsUrl + '" target="_blank" rel="noopener noreferrer">' + icon('pin') + '<span>' + esc(S.address[state.lang]) + '</span></a>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="footer-notes">' +
+            '<p>' + esc(L.footer.disclaimer) + '</p>' +
+            '<p>' + esc(L.footer.mediaNote) + '</p>' +
+            '<p>' + esc(L.footer.protoNote) + '</p>' +
+          '</div>' +
+          '<div class="footer-bottom">' +
+            '<span>© ' + new Date().getFullYear() + ' ' + esc(L.footer.rights) + '</span>' +
+            '<span>KINEO · ' + esc(S.city[state.lang]) + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</footer>';
+    }
+
+    function mobileBarHtml(L, S) {
+      return '<div class="mobile-bar">' +
+        '<a class="btn btn--outline" href="tel:' + S.phoneMainRaw + '">' + icon('phone') + esc(L.ui.mobileCall) + '</a>' +
+        '<a class="btn btn--primary" href="#rendez-vous">' + icon('calendar') + esc(L.ui.mobileBook) + '</a>' +
+      '</div>';
+    }
+
+    function render() {
+      var L = getL(), S = getS();
+      var root = document.documentElement;
+      root.lang = state.lang;
+      root.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+      document.title = L.meta.title;
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', L.meta.description);
+      var skip = document.getElementById('skipLink');
+      if (skip) skip.textContent = L.ui.skip;
+
+      var app = document.getElementById('app');
+      app.innerHTML =
+        headerHtml(L, S) +
+        '<main id="main">' +
+          heroHtml(L, S) +
+          highlightsHtml(L) +
+          introHtml(L) +
+          servicesHtml(L) +
+          clinicHtml(L, S) +
+          pathHtml(L) +
+          bookingHtml(L, S) +
+          faqHtml(L) +
+          contactHtml(L, S) +
+        '</main>' +
+        footerHtml(L, S) +
+        mobileBarHtml(L, S);
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2400);
+    }
+
+    function validateForm() {
+      var b = getL().booking, f = state.form;
+      var digits = f.phone.replace(/\D/g, '');
+      if (!f.name.trim() || f.name.trim().length < 2 || digits.length < 8 || !serviceById(f.service) || !f.date) {
+        return b.errorRequired;
+      }
+      return '';
+    }
+
+    document.addEventListener('click', function (e) {
+      var el = e.target.closest('[data-action]');
+      if (el) {
+        var action = el.getAttribute('data-action');
+        if (action === 'toggle-menu') {
+          state.menuOpen = !state.menuOpen;
+          var nav = document.getElementById('mainNav');
+          if (nav) nav.classList.toggle('open', state.menuOpen);
+          el.setAttribute('aria-expanded', String(state.menuOpen));
+          el.setAttribute('aria-label', state.menuOpen ? getL().ui.close : getL().ui.menu);
+          el.innerHTML = icon(state.menuOpen ? 'close' : 'menu');
+          return;
+        }
+        if (action === 'set-lang') {
+          var lang = el.getAttribute('data-lang');
+          if (lang && lang !== state.lang && state.data[lang]) {
+            state.lang = lang;
+            state.menuOpen = false;
+            state.error = '';
+            try { localStorage.setItem('kineo-lang', lang); } catch (err) {}
+            var y = window.scrollY;
+            render();
+            window.scrollTo(0, y);
+          }
+          return;
+        }
+        if (action === 'pick-service') {
+          state.form.service = el.getAttribute('data-service') || '';
+          state.submitted = false;
+          state.error = '';
+          render();
+          var target = document.getElementById('rendez-vous');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(function () {
+            var input = document.getElementById('bf-name');
+            if (input && !state.form.name) input.focus({ preventScroll: true });
+          }, 450);
+          return;
+        }
+        if (action === 'edit-recap') {
+          state.submitted = false;
+          state.error = '';
+          render();
+          var b2 = document.getElementById('rendez-vous');
+          if (b2) b2.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+        if (action === 'copy-recap') {
+          var text = buildRecapText();
+          var done = function () { showToast(getL().booking.copied); };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+          } else {
+            fallbackCopy(text, done);
+          }
+          return;
+        }
+      }
+      var navLink = e.target.closest('.nav a');
+      if (navLink && state.menuOpen) {
+        state.menuOpen = false;
+        var nav2 = document.getElementById('mainNav');
+        if (nav2) nav2.classList.remove('open');
+        var burger = document.querySelector('.burger');
+        if (burger) {
+          burger.setAttribute('aria-expanded', 'false');
+          burger.setAttribute('aria-label', getL().ui.menu);
+          burger.innerHTML = icon('menu');
+        }
+      }
+    });
+
+    function fallbackCopy(text, cb) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        cb();
+      } catch (err) { cb(); }
+    }
+
+    document.addEventListener('input', function (e) {
+      var field = e.target.closest('#bookingForm [name]');
+      if (!field) return;
+      if (field.name === 'timeIndex') {
+        state.form.timeIndex = Number(field.value) || 0;
+      } else {
+        state.form[field.name] = field.value;
+      }
+    });
+
+    document.addEventListener('change', function (e) {
+      var field = e.target.closest('#bookingForm [name]');
+      if (!field) return;
+      if (field.name === 'timeIndex') {
+        state.form.timeIndex = Number(field.value) || 0;
+      } else {
+        state.form[field.name] = field.value;
+      }
+    });
+
+    document.addEventListener('submit', function (e) {
+      if (!e.target || e.target.id !== 'bookingForm') return;
+      e.preventDefault();
+      state.form.name = state.form.name.trim();
+      state.form.phone = state.form.phone.trim();
+      state.form.message = state.form.message.trim();
+      var err = validateForm();
+      state.error = err;
+      if (err) {
+        render();
+        var sec = document.getElementById('rendez-vous');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      state.submitted = true;
+      state.error = '';
+      render();
+      var recap = document.getElementById('bookingRecap');
+      if (recap) recap.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    fetch('data/content.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) {
+        state.data = data;
+        var saved = null;
+        try { saved = localStorage.getItem('kineo-lang'); } catch (err) {}
+        if (saved && data[saved]) state.lang = saved;
+        else state.lang = data.meta.defaultLang || 'fr';
+        render();
+      })
+      .catch(function () {
+        var app = document.getElementById('app');
+        if (app) {
+          app.innerHTML = '<div class="noscript-box" style="margin-top:40px;"><strong>KINEO</strong> — Clinique de rééducation fonctionnelle et de balnéothérapie, 2 Boulevard des Cliniques, Zouaghi, 25000 Constantine. Téléphone : +213 44 984 400 — E-mail : info@kineo-dz.com.</div>';
+        }
+      });
+  })();
+  </script>
+</body>
+</html>

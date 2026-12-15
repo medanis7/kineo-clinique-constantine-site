@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "defaultLang": "fr",
+    "languages": [
+      { "code": "fr", "label": "FR", "name": "Français" },
+      { "code": "ar", "label": "ع", "name": "العربية" }
+    ]
+  },
+  "shared": {
+    "logo": "images/client/logo.jpg",
+    "exterior": "images/client/clinic-exterior.jpg",
+    "phoneMain": "+213 44 984 400",
+    "phoneMainRaw": "+21344984400",
+    "phoneAlt": "+213 552 59 39 42",
+    "phoneAltRaw": "+213552593942",
+    "email": "info@kineo-dz.com",
+    "mapsUrl": "https://maps.app.goo.gl/ik1tjDaBYs8ohar2A",
+    "facebook": "https://www.facebook.com/kineo.dz/",
+    "instagram": "https://www.instagram.com/kineo.clinique/",
+    "address": {
+      "fr": "2 Boulevard des Cliniques, Zouaghi, 25000 Constantine, Algérie",
+      "ar": "2 شارع العيادات، زواغي، 25000 قسنطينة، الجزائر"
+    },
+    "city": {
+      "fr": "Zouaghi, Constantine",
+      "ar": "زواغي، قسنطينة"
+    }
+  },
+  "fr": {
+    "brand": {
+      "tagline": "Clinique de rééducation fonctionnelle et de balnéothérapie"
+    },
+    "nav": {
+      "home": "Accueil",
+      "services": "Soins",
+      "clinic": "La clinique",
+      "path": "Parcours",
+      "faq": "Questions",
+      "contact": "Contact",
+      "book": "Demander un rendez-vous"
+    },
+    "hero": {
+      "eyebrow": "Zouaghi · Constantine",
+      "title": "Retrouver vos capacités,",
+      "accent": "à votre rythme.",
+      "lead": "KINEO réunit la rééducation fonctionnelle, la kinésithérapie et la balnéothérapie dans un même lieu à Constantine, avec des équipements et un accompagnement pensés pour vous.",
+      "ctaPrimary": "Demander un rendez-vous",
+      "ctaSecondary": "Découvrir les soins",
+      "call": "Appeler la clinique",
+      "realBadge": "Photo réelle de la clinique",
+      "imageCaption": "Façade de KINEO, 2 Boulevard des Cliniques, Zouaghi.",
+      "badges": [
+        "Rééducation fonctionnelle",
+        "Balnéothérapie & hydrothérapie",
+        "Podologie & pied diabétique"
+      ]
+    },
+    "highlights": [
+      { "icon": "heart", "title": "Prise en charge personnalisée", "text": "Un bilan initial et un programme adapté à votre situation." },
+      { "icon": "move", "title": "Rééducation & balnéothérapie", "text": "Salle de rééducation, cabines de soins et espace aquatique." },
+      { "icon": "users", "title": "Adultes et enfants", "text": "Rééducation de l'adulte et rééducation pédiatrique." },
+      { "icon": "globe", "title": "Accueil bilingue", "text": "Échanges en français et en arabe." }
+    ],
+    "intro": {
+      "eyebrow": "Notre approche",
+      "title": "Une clinique pensée pour le mouvement",
+      "lead": "Prendre le temps d'évaluer, expliquer clairement, puis ajuster les séances au fil de la progression.",
+      "paragraphs": [
+        "À KINEO, chaque prise en charge commence par un bilan fonctionnel. Le professionnel de santé écoute votre demande, évalue vos capacités et vous explique les objectifs du programme avant de débuter.",
+        "Il n'existe pas un programme unique : les séances peuvent associer exercices thérapeutiques, thérapie manuelle, techniques de physiothérapie et balnéothérapie. Elles sont adaptées à votre tolérance et réévaluées régulièrement."
+      ],
+      "pillars": [
+        { "icon": "clipboard", "title": "L'évaluation d'abord", "text": "Un bilan fonctionnel avant toute proposition de programme." },
+        { "icon": "layers", "title": "Des techniques complémentaires", "text": "Kinésithérapie, physiothérapie et eau, selon vos besoins." },
+        { "icon": "shield", "title": "Des objectifs réalistes", "text": "Un accompagnement progressif, sans promesse de guérison." }
+      ],
+      "note": "Les techniques présentées ne conviennent pas à tout le monde et ne garantissent aucun résultat. Seul un professionnel de santé peut vous orienter après évaluation."
+    },
+    "services": {
+      "eyebrow": "Nos soins",
+      "title": "Un catalogue clair, organisé par besoin",
+      "lead": "Huit domaines pour comprendre rapidement ce qui est proposé à la clinique KINEO. Chaque demande est étudiée lors d'un premier échange.",
+      "bookLabel": "Demander ce soin",
+      "illustrationLabel": "Illustration",
+      "kindLabels": {
+        "rehab": "Rééducation",
+        "manual": "Kinésithérapie",
+        "wellness": "Balnéothérapie",
+        "tech": "Physiothérapie",
+        "special": "Soins spécialisés"
+      },
+      "note": "La liste des techniques est large et certaines disponibilités doivent être confirmées auprès de l'accueil (aquabike, consultations du sommeil). Les soins sont proposés après évaluation et ne remplacent pas un suivi médical.",
+      "items": [
+        {
+          "id": "reeducation-fonctionnelle",
+          "icon": "move",
+          "kind": "rehab",
+          "title": "Rééducation fonctionnelle",
+          "desc": "Retrouver les gestes du quotidien, la mobilité et l'autonomie après une blessure, une intervention ou une période d'immobilisation.",
+          "items": ["Rééducation fonctionnelle", "Rééducation post-opératoire", "Mécanothérapie", "Programme personnalisé"],
+          "image": "images/stock/stock-rehab-gym.jpg",
+          "imageAlt": "Salle de rééducation avec équipements (illustration)"
+        },
+        {
+          "id": "kinesitherapie",
+          "icon": "hand",
+          "kind": "manual",
+          "title": "Kinésithérapie",
+          "desc": "Thérapie manuelle, massage thérapeutique et exercices guidés pour soulager la douleur et améliorer la mobilité, avec des programmes spécifiques.",
+          "items": ["Thérapie manuelle", "Massage thérapeutique", "Kinésithérapie respiratoire", "Rééducation pédiatrique", "Rééducation périnéale"],
+          "image": "images/stock/stock-massage.jpg",
+          "imageAlt": "Séance de massage thérapeutique sur le dos (illustration)"
+        },
+        {
+          "id": "reeducation-neurologique",
+          "icon": "brain",
+          "kind": "rehab",
+          "title": "Rééducation neurologique",
+          "desc": "Accompagnement rééducatif des personnes touchées par un trouble neurologique ou après un AVC, pour travailler l'équilibre, la coordination et l'autonomie.",
+          "items": ["Rééducation neurologique", "Rééducation après AVC", "Programmes de rééducation neurologique"],
+          "image": "images/stock/stock-neuro-rehab.jpg",
+          "imageAlt": "Modèle anatomique de cerveau (illustration)"
+        },
+        {
+          "id": "reeducation-orthopedique",
+          "icon": "bone",
+          "kind": "rehab",
+          "title": "Rééducation orthopédique et traumatologique",
+          "desc": "Rééducation après fracture, entorse, lésion sportive ou chirurgie orthopédique, pour récupérer amplitude, force et confiance dans le mouvement.",
+          "items": ["Rééducation orthopédique", "Rééducation post-opératoire", "Rééducation après traumatisme", "Mécanothérapie"],
+          "image": "images/stock/stock-orthopedic-rehab.jpg",
+          "imageAlt": "Praticien ajustant une attelle au poignet d'un patient (illustration)"
+        },
+        {
+          "id": "balneotherapie",
+          "icon": "waves",
+          "kind": "wellness",
+          "title": "Balnéothérapie et hydrothérapie",
+          "desc": "L'eau comme alliée : détente musculaire, mobilité et récupération dans un espace aquatique dédié, encadré par des professionnels.",
+          "items": ["Balnéothérapie", "Hydrothérapie", "Rééducation aquatique", "Massage à l'eau / hydrojet", "Hammam"],
+          "image": "images/stock/stock-balneotherapy-pool.jpg",
+          "imageAlt": "Bassin d'eau turquoise au coucher du soleil (illustration)"
+        },
+        {
+          "id": "physiotherapie",
+          "icon": "bolt",
+          "kind": "tech",
+          "title": "Physiothérapie et techniques spécialisées",
+          "desc": "Des techniques physiques utilisées pour soulager la douleur et soutenir la récupération, choisies par le praticien selon votre évaluation.",
+          "items": ["Électrothérapie", "TECAR thérapie", "Ondes de choc", "Cryothérapie", "Pressothérapie", "Ultrasons", "Bains de paraffine", "Mécanothérapie"],
+          "image": "images/stock/stock-manual-therapy.jpg",
+          "imageAlt": "Mains d'un praticien sur la nuque d'un patient (illustration)"
+        },
+        {
+          "id": "podologie",
+          "icon": "foot",
+          "kind": "special",
+          "title": "Podologie et soins du pied",
+          "desc": "Évaluation et soins du pied, avec une attention particulière portée aux personnes diabétiques et à la prévention des complications.",
+          "items": ["Podologie", "Pied diabétique", "Podométrie"],
+          "image": "",
+          "imageAlt": ""
+        },
+        {
+          "id": "consultations",
+          "icon": "stethoscope",
+          "kind": "special",
+          "title": "Consultations spécialisées",
+          "desc": "Des consultations médicales spécialisées s'intègrent au parcours de soins, selon les praticiens et les créneaux disponibles.",
+          "items": ["Consultations spécialisées", "Acupuncture", "Suivi des programmes neurologiques"],
+          "image": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "clinic": {
+      "eyebrow": "La clinique",
+      "title": "KINEO, au cœur de Zouaghi",
+      "realBadge": "Photo réelle",
+      "illusBadge": "Illustration",
+      "paragraphs": [
+        "Située au 2 Boulevard des Cliniques à Zouaghi, la clinique KINEO réunit sur un même site la rééducation fonctionnelle et la balnéothérapie. Notre approche : écouter, évaluer, expliquer clairement le programme, puis avancer à votre rythme.",
+        "Le plateau comprend des espaces de rééducation, des cabines de soins et un espace aquatique (piscine, hammam, jet d'eau) dédié à la balnéothérapie. Les équipements et techniques disponibles évoluent : l'accueil vous confirme ce qui est proposé au moment de votre prise en charge."
+      ],
+      "features": [
+        "Rééducation fonctionnelle et kinésithérapie",
+        "Balnéothérapie : piscine, hammam, jet d'eau",
+        "Physiothérapie : électrothérapie, ultrasons, ondes de choc, TECAR",
+        "Podologie et prise en charge du pied diabétique",
+        "Consultations spécialisées et acupuncture"
+      ],
+      "gallery": [
+        { "src": "images/client/clinic-exterior.jpg", "alt": "Façade de la clinique KINEO à Zouaghi avec son enseigne", "caption": "La clinique KINEO à Zouaghi, 2 Boulevard des Cliniques.", "real": true },
+        { "src": "images/stock/stock-balneotherapy-pool.jpg", "alt": "Bassin d'eau turquoise (illustration)", "caption": "Espace aquatique : bassin, hammam et hydrojet.", "real": false },
+        { "src": "images/stock/stock-hammam.jpg", "alt": "Cabine boisée de type sauna ou hammam (illustration)", "caption": "Ambiance hammam et détente.", "real": false },
+        { "src": "images/stock/stock-rehab-gym.jpg", "alt": "Salle de rééducation avec équipements (illustration)", "caption": "Salle de rééducation et mécanothérapie.", "real": false }
+      ]
+    },
+    "path": {
+      "eyebrow": "Votre parcours",
+      "title": "Comment se déroule une prise en charge",
+      "lead": "Quatre étapes simples, de votre premier appel au suivi de votre progression.",
+      "steps": [
+        { "num": "01", "title": "Vous nous contactez", "text": "Par téléphone, par e-mail ou via le formulaire de demande de rendez-vous. L'accueil vous indique les pièces à apporter." },
+        { "num": "02", "title": "Bilan initial", "text": "Le professionnel de santé vous écoute, évalue votre situation et répond à vos questions." },
+        { "num": "03", "title": "Programme personnalisé", "text": "Les objectifs, les techniques et le rythme des séances sont définis avec vous." },
+        { "num": "04", "title": "Suivi et ajustements", "text": "Votre progression est réévaluée régulièrement et le programme est adapté si nécessaire." }
+      ],
+      "note": "Le nombre et le rythme des séances dépendent de chaque situation et sont déterminés par le praticien."
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Les réponses avant votre visite",
+      "lead": "Les informations essentielles pour préparer votre demande. Pour un cas particulier, appelez la clinique.",
+      "items": [
+        { "q": "Comment prendre rendez-vous ?", "a": "Vous pouvez appeler la clinique, nous écrire par e-mail ou remplir le formulaire de demande de rendez-vous de cette page. La demande est ensuite confirmée par l'accueil : elle n'est définitive qu'après validation par la clinique." },
+        { "q": "Faut-il une ordonnance ?", "a": "Apportez vos documents médicaux si vous en disposez (ordonnance, comptes rendus, examens d'imagerie). L'accueil vous précisera ce qui est utile pour votre situation." },
+        { "q": "La balnéothérapie convient-elle à tout le monde ?", "a": "Non. Les séances dans l'eau font l'objet d'une évaluation préalable et peuvent être déconseillées dans certaines situations. Signalez toujours votre état de santé et vos antécédents au praticien." },
+        { "q": "Quels sont les tarifs et les modalités de paiement ?", "a": "Les tarifs et les modalités de prise en charge sont communiqués directement par l'accueil de la clinique. Aucun paiement n'est demandé sur ce site." },
+        { "q": "Les enfants sont-ils pris en charge ?", "a": "La rééducation pédiatrique fait partie des services identifiés à la clinique. La disponibilité des créneaux pour les enfants est à confirmer auprès de l'accueil." },
+        { "q": "Où se trouve la clinique et comment s'y rendre ?", "a": "La clinique est située au 2 Boulevard des Cliniques, Zouaghi, 25000 Constantine. Utilisez le lien Google Maps de la section Contact pour préparer votre itinéraire et vérifier l'entrée exacte." }
+      ]
+    },
+    "booking": {
+      "eyebrow": "Rendez-vous",
+      "title": "Demander un rendez-vous",
+      "lead": "Préparez votre demande en moins d'une minute. La clinique vous recontacte pour confirmer le créneau.",
+      "labels": {
+        "name": "Nom et prénom",
+        "phone": "Numéro de téléphone",
+        "service": "Soin ou service souhaité",
+        "date": "Date souhaitée",
+        "time": "Période souhaitée",
+        "message": "Message (facultatif)"
+      },
+      "placeholders": {
+        "name": "Votre nom complet",
+        "phone": "Ex. : 05 52 59 39 42",
+        "service": "Choisir un soin",
+        "message": "Précisions utiles pour l'organisation (sans informations médicales sensibles)"
+      },
+      "timeOptions": ["Sans préférence", "Matin", "Après-midi"],
+      "submit": "Préparer ma demande",
+      "reset": "Modifier",
+      "errorRequired": "Merci de compléter les champs obligatoires (nom, téléphone, soin et date souhaitée).",
+      "errorPhone": "Merci de saisir un numéro de téléphone valide.",
+      "recapTitle": "Votre demande est prête",
+      "recapIntro": "Elle n'est pas encore envoyée. Choisissez ci-dessous comment la transmettre à la clinique :",
+      "recapNote": "Rappel : ceci est une demande de rendez-vous, pas une réservation confirmée. La clinique doit valider la disponibilité.",
+      "callBtn": "Appeler pour transmettre",
+      "mailBtn": "Envoyer par e-mail",
+      "copyBtn": "Copier le message",
+      "copied": "Message copié dans le presse-papiers.",
+      "mailSubject": "Demande de rendez-vous — KINEO",
+      "privacy": "N'indiquez pas de diagnostic, de résultat d'examen ni d'autre information médicale sensible dans ce formulaire.",
+      "directTitle": "Vous préférez nous appeler ?",
+      "directText": "L'accueil vous répond et vous indique les disponibilités ainsi que les documents à apporter.",
+      "recapLabels": {
+        "name": "Nom",
+        "phone": "Téléphone",
+        "service": "Soin souhaité",
+        "date": "Date souhaitée",
+        "time": "Période",
+        "message": "Message"
+      }
+    },
+    "contact": {
+      "eyebrow": "Contact & accès",
+      "title": "Nous trouver à Constantine",
+      "lead": "La clinique se situe à Zouaghi, sur le Boulevard des Cliniques. Pour toute question, un seul réflexe : appeler l'accueil.",
+      "addressLabel": "Adresse",
+      "phoneLabel": "Téléphone principal",
+      "phoneAltLabel": "Téléphone secondaire",
+      "emailLabel": "E-mail",
+      "hoursLabel": "Horaires d'ouverture",
+      "hoursText": "Horaires à confirmer auprès de l'accueil. Les horaires publiés en ligne peuvent varier : appelez la clinique avant votre déplacement.",
+      "socialLabel": "Réseaux sociaux",
+      "mapsBtn": "Ouvrir l'itinéraire dans Google Maps",
+      "callBtn": "Appeler la clinique",
+      "emailBtn": "Écrire un e-mail"
+    },
+    "footer": {
+      "tagline": "Clinique de rééducation fonctionnelle et de balnéothérapie à Zouaghi, Constantine.",
+      "disclaimer": "Les informations de ce site sont fournies à titre général et ne remplacent pas une consultation médicale. Aucune promesse de guérison ni garantie de résultat n'est formulée. La disponibilité des services est confirmée par la clinique.",
+      "mediaNote": "Le logo et la photo de façade sont des documents réels de la clinique KINEO. Les autres visuels sont des illustrations et ne représentent pas la clinique.",
+      "protoNote": "Prototype proposé par Anixis — contenu et visuels à valider avec la clinique avant la mise en ligne officielle.",
+      "rights": "KINEO — Tous droits réservés."
+    },
+    "ui": {
+      "menu": "Ouvrir le menu",
+      "close": "Fermer le menu",
+      "logoAlt": "Logo KINEO — Clinique de Rééducation Fonctionnelle et Balnéothérapie",
+      "langSwitch": "Changer de langue",
+      "skip": "Aller au contenu principal",
+      "mobileCall": "Appeler",
+      "mobileBook": "Rendez-vous"
+    },
+    "meta": {
+      "title": "KINEO — Rééducation fonctionnelle & balnéothérapie à Constantine",
+      "description": "Clinique KINEO à Zouaghi, Constantine : rééducation fonctionnelle, kinésithérapie, balnéothérapie, physiothérapie et podologie. Demandez un rendez-vous."
+    }
+  },
+  "ar": {
+    "brand": {
+      "tagline": "عيادة إعادة التأهيل الوظيفي والعلاج بالمياه"
+    },
+    "nav": {
+      "home": "الرئيسية",
+      "services": "الخدمات",
+      "clinic": "العيادة",
+      "path": "مسار العلاج",
+      "faq": "الأسئلة الشائعة",
+      "contact": "اتصل بنا",
+      "book": "طلب موعد"
+    },
+    "hero": {
+      "eyebrow": "زواغي · قسنطينة",
+      "title": "استعيدوا حركتكم وقدراتكم،",
+      "accent": "بخطوات مدروسة.",
+      "lead": "تجمع عيادة KINEO في مكان واحد بين إعادة التأهيل الوظيفي والعلاج الطبيعي والعلاج بالمياه في قسنطينة، بتجهيزات ومواكبة مصممة من أجلكم.",
+      "ctaPrimary": "طلب موعد",
+      "ctaSecondary": "اكتشف الخدمات",
+      "call": "اتصل بالعيادة",
+      "realBadge": "صورة حقيقية للعيادة",
+      "imageCaption": "واجهة عيادة KINEO، 2 شارع العيادات، زواغي.",
+      "badges": [
+        "إعادة التأهيل الوظيفي",
+        "العلاج بالمياه والعلاج المائي",
+        "البودولوجيا والقدم السكرية"
+      ]
+    },
+    "highlights": [
+      { "icon": "heart", "title": "متابعة شخصية", "text": "تقييم أولي وبرنامج يتلاءم مع وضعيتكم." },
+      { "icon": "move", "title": "تأهيل وعلاج بالمياه", "text": "قاعة لإعادة التأهيل، غرف للعلاجات وفضاء مائي." },
+      { "icon": "users", "title": "للبالغين والأطفال", "text": "إعادة تأهيل البالغين والأطفال." },
+      { "icon": "globe", "title": "استقبال بلغتين", "text": "التواصل متاح بالفرنسية والعربية." }
+    ],
+    "intro": {
+      "eyebrow": "نهجنا",
+      "title": "عيادة فُكّرت من أجل الحركة",
+      "lead": "الإنصات أولاً، ثم التقييم، ثم شرح واضح للبرنامج ومتابعة تقدمكم جلسة بعد جلسة.",
+      "paragraphs": [
+        "في KINEO، تبدأ كل متابعة بتقييم وظيفي. يستمع المختص إلى طلبكم، يقيّم قدراتكم ويشرح لكم أهداف البرنامج قبل البدء.",
+        "لا يوجد برنامج واحد يناسب الجميع: قد تجمع الجلسات بين التمارين العلاجية والعلاج اليدوي وتقنيات الفيزيولوجيا والعلاج بالمياه، وتُكيَّف مع تحمّلكم وتُعاد مراجعتها بانتظام."
+      ],
+      "pillars": [
+        { "icon": "clipboard", "title": "التقييم أولاً", "text": "تقييم وظيفي قبل اقتراح أي برنامج." },
+        { "icon": "layers", "title": "تقنيات متكاملة", "text": "علاج طبيعي وفيزيولوجي ومائي حسب احتياجاتكم." },
+        { "icon": "shield", "title": "أهداف واقعية", "text": "مواكبة تدريجية دون وعود بالشفاء." }
+      ],
+      "note": "التقنيات المعروضة لا تناسب الجميع ولا تضمن أي نتيجة. المختص في الصحة هو من يوجهكم بعد التقييم."
+    },
+    "services": {
+      "eyebrow": "خدماتنا",
+      "title": "دليل واضح للخدمات حسب الحاجة",
+      "lead": "ثمانية مجالات تساعدكم على فهم ما تقدمه عيادة KINEO بسرعة. يُدرس كل طلب أثناء التواصل الأول.",
+      "bookLabel": "طلب هذه الخدمة",
+      "illustrationLabel": "صورة توضيحية",
+      "kindLabels": {
+        "rehab": "إعادة تأهيل",
+        "manual": "علاج طبيعي",
+        "wellness": "علاج بالمياه",
+        "tech": "فيزيولوجيا",
+        "special": "رعاية متخصصة"
+      },
+      "note": "قائمة التقنيات واسعة وبعض الخدمات تتطلب تأكيد التوفر مع الاستقبال (الأكوابايك، استشارات النوم). تُقترح العلاجات بعد التقييم ولا تعوض المتابعة الطبية.",
+      "items": [
+        {
+          "id": "reeducation-fonctionnelle",
+          "icon": "move",
+          "kind": "rehab",
+          "title": "إعادة التأهيل الوظيفي",
+          "desc": "استعادة حركات الحياة اليومية والتنقل والاستقلالية بعد إصابة أو جراحة أو فترة تثبيت.",
+          "items": ["إعادة التأهيل الوظيفي", "إعادة التأهيل بعد الجراحة", "العلاج الميكانيكي", "برنامج شخصي"],
+          "image": "images/stock/stock-rehab-gym.jpg",
+          "imageAlt": "قاعة إعادة تأهيل مجهزة (صورة توضيحية)"
+        },
+        {
+          "id": "kinesitherapie",
+          "icon": "hand",
+          "kind": "manual",
+          "title": "العلاج الطبيعي (الكينيزيتيرابي)",
+          "desc": "علاج يدوي وتدليك علاجي وتمارين موجهة لتخفيف الألم وتحسين الحركة، مع برامج خاصة.",
+          "items": ["العلاج اليدوي", "التدليك العلاجي", "العلاج الطبيعي التنفسي", "إعادة تأهيل الأطفال", "إعادة تأهيل قاع الحوض"],
+          "image": "images/stock/stock-massage.jpg",
+          "imageAlt": "جلسة تدليك علاجي للظهر (صورة توضيحية)"
+        },
+        {
+          "id": "reeducation-neurologique",
+          "icon": "brain",
+          "kind": "rehab",
+          "title": "إعادة التأهيل العصبي",
+          "desc": "مواكبة تأهيلية للأشخاص المصابين باضطراب عصبي أو المتعافين بعد جلطة دماغية، لتحسين التوازن والتناسق والاستقلالية.",
+          "items": ["إعادة التأهيل العصبي", "إعادة التأهيل بعد الجلطة الدماغية", "برامج إعادة التأهيل العصبي"],
+          "image": "images/stock/stock-neuro-rehab.jpg",
+          "imageAlt": "مجسم تشريحي للدماغ (صورة توضيحية)"
+        },
+        {
+          "id": "reeducation-orthopedique",
+          "icon": "bone",
+          "kind": "rehab",
+          "title": "إعادة التأهيل العظمي والرضحي",
+          "desc": "إعادة تأهيل بعد الكسور والالتواءات والإصابات الرياضية أو جراحة العظام، لاستعادة المدى الحركي والقوة والثقة في الحركة.",
+          "items": ["إعادة التأهيل العظمي", "إعادة التأهيل بعد الجراحة", "إعادة التأهيل بعد الرضوح", "العلاج الميكانيكي"],
+          "image": "images/stock/stock-orthopedic-rehab.jpg",
+          "imageAlt": "مختص يضبط دعامة لمعصم مريض (صورة توضيحية)"
+        },
+        {
+          "id": "balneotherapie",
+          "icon": "waves",
+          "kind": "wellness",
+          "title": "العلاج بالمياه (البالنيوترابي) والعلاج المائي",
+          "desc": "الماء حليفكم: استرخاء العضلات وتخفيف الآلام وتحسين المرونة والاستشفاء في فضاء مائي مخصص بإشراف مختصين.",
+          "items": ["العلاج بالمياه", "العلاج المائي", "إعادة التأهيل المائي", "التدليك المائي / الهيدروجيت", "الحمّام"],
+          "image": "images/stock/stock-balneotherapy-pool.jpg",
+          "imageAlt": "مسبح بمياه فيروزية عند غروب الشمس (صورة توضيحية)"
+        },
+        {
+          "id": "physiotherapie",
+          "icon": "bolt",
+          "kind": "tech",
+          "title": "الفيزيولوجيا والتقنيات المتخصصة",
+          "desc": "تقنيات فيزيائية تُستعمل لتخفيف الألم ودعم التعافي، يختارها المختص حسب تقييمكم.",
+          "items": ["العلاج الكهربائي", "تقنية TECAR", "الموجات التصادمية", "العلاج بالبرودة", "العلاج بالضغط", "الموجات فوق الصوتية", "حمامات البارافين", "العلاج الميكانيكي"],
+          "image": "images/stock/stock-manual-therapy.jpg",
+          "imageAlt": "يدا مختص على رقبة مريض (صورة توضيحية)"
+        },
+        {
+          "id": "podologie",
+          "icon": "foot",
+          "kind": "special",
+          "title": "البودولوجيا والعناية بالقدم",
+          "desc": "تقييم القدم والعناية بها، مع اهتمام خاص بالأشخاص المصابين بالسكري والوقاية من المضاعفات.",
+          "items": ["البودولوجيا", "القدم السكرية", "القياس البودومتري"],
+          "image": "",
+          "imageAlt": ""
+        },
+        {
+          "id": "consultations",
+          "icon": "stethoscope",
+          "kind": "special",
+          "title": "استشارات متخصصة",
+          "desc": "استشارات طبية متخصصة تندرج ضمن مسار العلاج، حسب الأطباء المختصين والمواعيد المتوفرة.",
+          "items": ["استشارات متخصصة", "الوخز بالإبر", "متابعة البرامج العصبية"],
+          "image": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "clinic": {
+      "eyebrow": "العيادة",
+      "title": "KINEO في قلب زواغي",
+      "realBadge": "صورة حقيقية",
+      "illusBadge": "صورة توضيحية",
+      "paragraphs": [
+        "تقع عيادة KINEO في 2 شارع العيادات بزواغي، وتجمع في المكان نفسه بين إعادة التأهيل الوظيفي والعلاج بالمياه. نهجنا: الإنصات، التقييم، شرح البرنامج بوضوح، ثم التقدم بالوتيرة التي تناسبكم.",
+        "تضم العيادة فضاءات لإعادة التأهيل وغرفاً للعلاجات وفضاءً مائياً (مسبح، حمّام، هيدروجيت) مخصصاً للعلاج بالمياه. التجهيزات والتقنيات المتاحة قابلة للتطور، ويؤكد لكم الاستقبال ما هو متوفر عند بدء المتابعة."
+      ],
+      "features": [
+        "إعادة تأهيل وظيفي وعلاج طبيعي",
+        "العلاج بالمياه: مسبح، حمّام، هيدروجيت",
+        "فيزيولوجيا: علاج كهربائي، موجات فوق صوتية، موجات تصادمية، TECAR",
+        "البودولوجيا والعناية بالقدم السكرية",
+        "استشارات متخصصة ووخز بالإبر"
+      ],
+      "gallery": [
+        { "src": "images/client/clinic-exterior.jpg", "alt": "واجهة عيادة KINEO بزواغي مع اللافتة", "caption": "عيادة KINEO بزواغي، 2 شارع العيادات.", "real": true },
+        { "src": "images/stock/stock-balneotherapy-pool.jpg", "alt": "مسبح بمياه فيروزية (صورة توضيحية)", "caption": "الفضاء المائي: مسبح، حمّام وهيدروجيت.", "real": false },
+        { "src": "images/stock/stock-hammam.jpg", "alt": "غرفة خشبية على طراز الساونا أو الحمّام (صورة توضيحية)", "caption": "أجواء الحمّام والاسترخاء.", "real": false },
+        { "src": "images/stock/stock-rehab-gym.jpg", "alt": "قاعة إعادة تأهيل مجهزة (صورة توضيحية)", "caption": "قاعة إعادة التأهيل والعلاج الميكانيكي.", "real": false }
+      ]
+    },
+    "path": {
+      "eyebrow": "مساركم",
+      "title": "كيف تتم المتابعة؟",
+      "lead": "أربع خطوات بسيطة، من أول اتصال إلى متابعة تقدمكم.",
+      "steps": [
+        { "num": "01", "title": "التواصل معنا", "text": "عبر الهاتف أو البريد الإلكتروني أو نموذج طلب الموعد. يوضح لكم الاستقبال الوثائق التي يجب إحضارها." },
+        { "num": "02", "title": "التقييم الأولي", "text": "يستمع إليكم المختص، يقيّم وضعيتكم ويجيب عن أسئلتكم." },
+        { "num": "03", "title": "برنامج شخصي", "text": "تُحدد الأهداف والتقنيات ووتيرة الجلسات بالاتفاق معكم." },
+        { "num": "04", "title": "المتابعة والتعديل", "text": "تُعاد مراجعة تقدمكم بانتظام ويُعدَّل البرنامج عند الحاجة." }
+      ],
+      "note": "عدد الجلسات ووتيرتها يعتمدان على كل حالة ويحددهما المختص."
+    },
+    "faq": {
+      "eyebrow": "الأسئلة الشائعة",
+      "title": "إجابات قبل زيارتكم",
+      "lead": "المعلومات الأساسية لتجهيز طلبكم. لحالة خاصة، اتصلوا بالعيادة.",
+      "items": [
+        { "q": "كيف أحجز موعداً؟", "a": "يمكنكم الاتصال بالعيادة أو مراسلتنا عبر البريد الإلكتروني أو ملء نموذج طلب الموعد في هذه الصفحة. يتصل بكم الاستقبال بعد ذلك للتأكيد: الموعد لا يصبح نهائياً إلا بعد موافقة العيادة." },
+        { "q": "هل أحتاج إلى وصفة طبية؟", "a": "أحضروا وثائقكم الطبية إن توفرت (وصفة، تقارير، صور أشعة). يوضح لكم الاستقبال ما هو مفيد لحالتكم." },
+        { "q": "هل العلاج بالمياه مناسب للجميع؟", "a": "لا. تخضع الجلسات المائية لتقييم مسبق وقد لا تكون مناسبة في بعض الحالات. أخبروا المختص دائماً بحالتكم الصحية وتاريخكم الطبي." },
+        { "q": "ما هي الأسعار وطرق الدفع؟", "a": "تُقدَّم الأسعار وطرق التكفل مباشرة من استقبال العيادة. لا يُطلب أي دفع عبر هذا الموقع." },
+        { "q": "هل تستقبلون الأطفال؟", "a": "إعادة تأهيل الأطفال مدرجة ضمن الخدمات المتوفرة بالعيادة. يُرجى تأكيد توفر مواعيد خاصة بالأطفال مع الاستقبال." },
+        { "q": "أين تقع العيادة وكيف أصل إليها؟", "a": "تقع العيادة في 2 شارع العيادات، زواغي، 25000 قسنطينة. استعملوا رابط خرائط Google في قسم الاتصال لتجهيز مساركم والتأكد من المدخل الصحيح." }
+      ]
+    },
+    "booking": {
+      "eyebrow": "المواعيد",
+      "title": "طلب موعد",
+      "lead": "جهزوا طلبكم في أقل من دقيقة. تتصل بكم العيادة لتأكيد الموعد.",
+      "labels": {
+        "name": "الاسم واللقب",
+        "phone": "رقم الهاتف",
+        "service": "الخدمة المطلوبة",
+        "date": "التاريخ المفضل",
+        "time": "الفترة المفضلة",
+        "message": "رسالة (اختياري)"
+      },
+      "placeholders": {
+        "name": "اسمكم الكامل",
+        "phone": "مثال: 0552 59 39 42",
+        "service": "اختر خدمة",
+        "message": "تفاصيل تنظيمية مفيدة (بدون معلومات طبية حساسة)"
+      },
+      "timeOptions": ["بدون تفضيل", "صباحاً", "بعد الزوال"],
+      "submit": "تجهيز الطلب",
+      "reset": "تعديل",
+      "errorRequired": "يرجى إكمال الحقول الإلزامية (الاسم، الهاتف، الخدمة والتاريخ المفضل).",
+      "errorPhone": "يرجى إدخال رقم هاتف صحيح.",
+      "recapTitle": "طلبكم جاهز",
+      "recapIntro": "لم يتم إرساله بعد. اختاروا إحدى الطرق التالية لإيصاله إلى العيادة:",
+      "recapNote": "تذكير: هذا طلب موعد وليس حجزاً مؤكداً. يجب على العيادة تأكيد التوفر.",
+      "callBtn": "الاتصال لإرسال الطلب",
+      "mailBtn": "الإرسال عبر البريد الإلكتروني",
+      "copyBtn": "نسخ الرسالة",
+      "copied": "تم نسخ الرسالة.",
+      "mailSubject": "طلب موعد — KINEO",
+      "privacy": "لا تذكروا التشخيص أو نتائج الفحوصات أو أي معلومات طبية حساسة في هذا النموذج.",
+      "directTitle": "تفضلون الاتصال؟",
+      "directText": "يجيبكم الاستقبال ويوضح لكم المواعيد المتوفرة والوثائق التي يجب إحضارها.",
+      "recapLabels": {
+        "name": "الاسم",
+        "phone": "الهاتف",
+        "service": "الخدمة المطلوبة",
+        "date": "التاريخ المفضل",
+        "time": "الفترة",
+        "message": "الرسالة"
+      }
+    },
+    "contact": {
+      "eyebrow": "الاتصال والوصول",
+      "title": "تجدوننا في قسنطينة",
+      "lead": "تقع العيادة بزواغي في شارع العيادات. لأي استفسار، اتصلوا بالاستقبال.",
+      "addressLabel": "العنوان",
+      "phoneLabel": "الهاتف الرئيسي",
+      "phoneAltLabel": "الهاتف الثانوي",
+      "emailLabel": "البريد الإلكتروني",
+      "hoursLabel": "ساعات العمل",
+      "hoursText": "ساعات العمل تُؤكَّد مع الاستقبال. قد تختلف المواعيد المنشورة عبر الإنترنت: اتصلوا بالعيادة قبل التنقل.",
+      "socialLabel": "الشبكات الاجتماعية",
+      "mapsBtn": "فتح المسار في خرائط Google",
+      "callBtn": "اتصل بالعيادة",
+      "emailBtn": "إرسال بريد إلكتروني"
+    },
+    "footer": {
+      "tagline": "عيادة إعادة التأهيل الوظيفي والعلاج بالمياه بزواغي، قسنطينة.",
+      "disclaimer": "المعلومات المنشورة في هذا الموقع ذات طابع عام ولا تعوض الاستشارة الطبية. لا نقدم أي وعد بالشفاء أو ضمان للنتائج. تؤكد العيادة توفر الخدمات.",
+      "mediaNote": "الشعار وصورة الواجهة وثائق حقيقية لعيادة KINEO. أما الصور الأخرى فهي توضيحية ولا تمثل العيادة.",
+      "protoNote": "نموذج مقترح من Anixis — المحتوى والصور بحاجة إلى مصادقة العيادة قبل النشر الرسمي.",
+      "rights": "KINEO — جميع الحقوق محفوظة."
+    },
+    "ui": {
+      "menu": "فتح القائمة",
+      "close": "إغلاق القائمة",
+      "logoAlt": "شعار KINEO — عيادة إعادة التأهيل الوظيفي والعلاج بالمياه",
+      "langSwitch": "تغيير اللغة",
+      "skip": "الانتقال إلى المحتوى الرئيسي",
+      "mobileCall": "اتصال",
+      "mobileBook": "موعد"
+    },
+    "meta": {
+      "title": "KINEO — إعادة التأهيل الوظيفي والعلاج بالمياه بقسنطينة",
+      "description": "عيادة KINEO بزواغي، قسنطينة: إعادة تأهيل وظيفي، علاج طبيعي، علاج بالمياه، فيزيولوجيا وبودولوجيا. اطلبوا موعداً."
+    }
+  }
+}

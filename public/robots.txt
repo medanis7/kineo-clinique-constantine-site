@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kineo-clinique-constantine.pages.dev/sitemap.xml
